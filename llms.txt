@@ -1,0 +1,13 @@
+# Points de Santos
+
+> Guia dos melhores bares, restaurantes, quiosques da orla, choperias, botecos e docerias de Santos (SP) e da Baixada Santista, organizados por bairro, estilo e ocasião.
+
+O Points de Santos é um guia local mantido pela Lisboa Solutions. Os conteúdos são organizados por bairro (Gonzaga, Boqueirão, Ponta da Praia, Embaré, Aparecida, José Menino, Pompéia e Centro Histórico) e por categoria (chopp e cervejarias, quiosques da orla, restaurantes, botecos, doces e cafés, hambúrguer e lanches). Também cobre Praia Grande, São Vicente e Guarujá.
+
+## Páginas principais
+- [Página inicial](https://pointsdesantos.com.br/): visão geral dos points de Santos por categoria e bairro, temporada de verão e perguntas frequentes.
+
+## Contexto
+- Alta temporada: de dezembro a março, com picos no Réveillon e no Carnaval.
+- Referência de localização usada pelos santistas: os canais numerados de 1 a 7 ao longo da orla.
+- Estabelecimentos marcados como "Parceiro" têm página própria com dados verificados (endereço, horário, contato).

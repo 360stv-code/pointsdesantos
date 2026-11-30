@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" role="img" aria-label="Points de Santos">
+  <g fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 10C28.5 10 17 21.8 17 37c0 19 27 51 27 51s27-32 27-51C71 21.8 59.5 10 44 10Z"/>
+    <path d="M37 52V24h9a8 8 0 0 1 0 16h-9"/>
+    <path d="M27 50c5.5-4 11-4 16.5 0s11 4 16.5 0"/>
+  </g>
+  <text x="88" y="62" font-family="'Cormorant Garamond',Georgia,serif" font-size="46" font-weight="600" fill="#C9A96E">Points</text>
+  <text x="90" y="92" font-family="Inter,Arial,sans-serif" font-size="15" letter-spacing="5" fill="#C9A96E">DE SANTOS</text>
+</svg>
