@@ -8,6 +8,12 @@
 <link rel="canonical" href="https://pointsdesantos.com.br/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0B1F33">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Points">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <meta name="geo.region" content="BR-SP">
 <meta name="geo.placename" content="Santos">
 
@@ -185,6 +191,33 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255
   .hero .wrap{padding-bottom:110px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* app feel + menu mobile */
+html{background:var(--navy)}
+body{background:var(--navy);padding-bottom:0}
+main>section:not(.hero):not(.dark):not(.page-hero),.article{background:var(--cream)}
+footer{background:var(--navy);padding-bottom:calc(32px + env(safe-area-inset-bottom))}
+.top .wrap{padding-top:env(safe-area-inset-top)}
+.menu-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:rgba(11,31,51,.35);color:var(--gold);cursor:pointer;backdrop-filter:blur(6px)}
+.menu-btn svg{width:22px;height:22px}
+.drawer{position:fixed;inset:0;z-index:100;pointer-events:none}
+.drawer .scrim{position:absolute;inset:0;background:rgba(4,12,22,.55);opacity:0;transition:opacity .25s}
+.drawer .panel{position:absolute;top:0;right:0;bottom:0;width:min(82vw,340px);background:var(--navy);border-left:1px solid var(--line);padding:calc(20px + env(safe-area-inset-top)) 26px calc(24px + env(safe-area-inset-bottom));transform:translateX(100%);transition:transform .3s ease;display:flex;flex-direction:column}
+.drawer.open{pointer-events:auto}
+.drawer.open .scrim{opacity:1}
+.drawer.open .panel{transform:none}
+.drawer .close{align-self:flex-end;background:none;border:0;color:var(--gold);font-size:2rem;line-height:1;cursor:pointer;width:44px;height:44px}
+.drawer nav{display:flex;flex-direction:column;margin-top:18px}
+.drawer nav a{font-family:var(--serif);font-size:1.7rem;color:#fff;padding:12px 0;border-bottom:1px solid rgba(201,169,110,.15)}
+.drawer nav a:hover{color:var(--gold)}
+.drawer .small{margin-top:auto;font-size:.8rem;color:#8d99a6}
+.drawer .small a{color:var(--gold)}
+body.lock{overflow:hidden}
+.partner-lite{border-top:1px solid #e3dccd;padding:40px 0 8px;display:flex;flex-direction:column;gap:10px}
+.partner-lite h2{font-size:1.6rem;margin:0}
+.partner-lite p{color:var(--muted);font-size:.92rem;max-width:620px}
+.partner-lite a{color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+@media (min-width:768px){.menu-btn{display:none}}
 </style>
 </head>
 <body>
@@ -199,10 +232,26 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255
       <a href="#categorias">Categorias</a>
       <a href="#bairros">Bairros</a>
       <a href="/reveillon-santos/">Réveillon</a>
-      <a href="#parceiros">Para estabelecimentos</a>
+      <a href="#faq-t">Dúvidas</a>
     </nav>
+    <button class="menu-btn" type="button" aria-label="Abrir menu" aria-controls="drawer" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M9 17h11"/></svg></button>
   </div>
 </header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="scrim" data-close></div>
+  <div class="panel" role="dialog" aria-label="Menu">
+    <button class="close" type="button" aria-label="Fechar menu" data-close>×</button>
+    <nav aria-label="Menu">
+      <a href="/#categorias">Categorias</a>
+      <a href="/#bairros">Bairros</a>
+      <a href="/reveillon-santos/">Réveillon em Santos</a>
+      <a href="/#temporada">Temporada de verão</a>
+      <a href="/#faq-t">Perguntas frequentes</a>
+    </nav>
+    <p class="small">É um estabelecimento? <a href="/#parceiros">Fale com a gente</a></p>
+  </div>
+</div>
+
 
 <main>
   <section class="hero" aria-label="Destaque">
@@ -216,7 +265,7 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255
       <p>Bares, restaurantes, quiosques da orla e docerias escolhidos a dedo — por bairro, por estilo e para cada momento.</p>
       <div class="ctas">
         <a class="btn btn-gold" href="#bairros" data-track="cta_explorar_hero">Explorar por bairro</a>
-        <a class="btn btn-ghost" href="#parceiros" data-track="cta_parceiro_hero">Seja um parceiro</a>
+        <a class="btn btn-ghost" href="/reveillon-santos/" data-track="cta_reveillon_hero">Guia do Réveillon</a>
       </div>
     </div>
     <span class="credit">Foto: Blanti Sanches / Pexels</span>
@@ -267,26 +316,6 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255
     </div>
   </section>
 
-  <section id="parceiros">
-    <div class="wrap">
-      <div class="partner">
-        <div>
-          <span class="eyebrow">Para estabelecimentos</span>
-          <h2>Seu point recomendado no Google e nas IAs</h2>
-          <p>Hoje, muita gente pergunta ao ChatGPT, ao Gemini e à IA do Google onde comer e beber. O Points de Santos foi construído para ser a fonte que essas respostas citam.</p>
-        </div>
-        <div>
-          <ul>
-            <li>Página própria com fotos, cardápio, horários e rota</li>
-            <li>Estrutura otimizada para Google e inteligência artificial</li>
-            <li>Destaque nas listas por bairro e por categoria</li>
-            <li>Relatório de cliques no WhatsApp, rotas e ligações</li>
-          </ul>
-          <p style="margin-top:24px"><a class="btn btn-gold" href="https://wa.me/5511981926523?text=Ol%C3%A1!%20Quero%20meu%20estabelecimento%20no%20Points%20de%20Santos." data-track="whatsapp_seja_parceiro" rel="noopener" target="_blank">Quero ser parceiro</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <section class="faq" aria-labelledby="faq-t">
     <div class="wrap">
@@ -296,6 +325,11 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255
       <details><summary>Onde ficam os quiosques da orla de Santos?</summary><p class="faq-a">Os quiosques ficam ao longo da orla, junto ao jardim da praia, que vai do José Menino à Ponta da Praia. As referências mais usadas pelos santistas são os canais numerados de 1 a 7.</p></details>
       <details><summary>Onde tomar chopp em Santos?</summary><p class="faq-a">Santos tem choperias tradicionais, cervejarias artesanais com torneiras próprias e quiosques de chopp pé na areia. O Points de Santos organiza essas opções por bairro e por estilo, do boteco clássico à cervejaria artesanal.</p></details>
       <details><summary>Qual a melhor época para aproveitar os points de Santos?</summary><p class="faq-a">A alta temporada vai de dezembro a março, com Réveillon e Carnaval como picos de movimento. Nesse período vale reservar com antecedência, principalmente nos restaurantes da orla.</p></details>
+      <div class="partner-lite" id="parceiros">
+        <span class="eyebrow">Para estabelecimentos</span>
+        <h2>Tem um bar, restaurante ou quiosque em Santos?</h2>
+        <p>O Points de Santos é um guia feito para quem procura onde comer e beber na cidade. Se você quer que seu estabelecimento faça parte, <a href="https://wa.me/5511981926523?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Points%20de%20Santos." data-track="whatsapp_seja_parceiro" rel="noopener" target="_blank">fale com a gente</a>.</p>
+      </div>
     </div>
   </section>
 </main>
@@ -308,16 +342,12 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255
         <p>O guia dos melhores bares, restaurantes, quiosques e docerias de Santos e da Baixada Santista.</p>
       </div>
       <div><p><a href="#categorias">Categorias</a></p><p><a href="#bairros">Bairros</a></p><p><a href="#temporada">Temporada</a></p><p><a href="/reveillon-santos/">Réveillon em Santos</a></p></div>
-      <div><p><a href="#parceiros">Para estabelecimentos</a></p><p><a href="mailto:360stv@gmail.com">Contato</a></p></div>
+      <div><p><a href="#faq-t">Perguntas frequentes</a></p><p><a href="#parceiros">Para estabelecimentos</a></p><p><a href="mailto:360stv@gmail.com">Contato</a></p></div>
     </div>
     <p class="legal">© 2026 Points de Santos · Um projeto Lisboa Solutions. Todos os direitos reservados. Foto de capa: Blanti Sanches (Drones Adventure) via Pexels.</p>
   </div>
 </footer>
 
-<nav class="bar" aria-label="Ações rápidas">
-  <a class="btn btn-ghost" href="#bairros" data-track="bar_explorar">Explorar</a>
-  <a class="btn btn-gold" href="#parceiros" data-track="bar_seja_parceiro">Seja parceiro</a>
-</nav>
 
 <script>
 /* ===== Rastreamento de cliques (Clarity + GA4) =====
@@ -326,6 +356,12 @@ var CLARITY_ID = "";   // ex.: "abc123xyz"
 var GA4_ID = "";       // ex.: "G-XXXXXXX"
 if (CLARITY_ID) {(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script",CLARITY_ID);}
 if (GA4_ID) {var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id="+GA4_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",GA4_ID);}
+/* menu */
+(function(){var d=document.getElementById("drawer"),b=document.querySelector(".menu-btn");if(!d||!b)return;
+function o(){d.classList.add("open");d.setAttribute("aria-hidden","false");b.setAttribute("aria-expanded","true");document.body.classList.add("lock")}
+function c(){d.classList.remove("open");d.setAttribute("aria-hidden","true");b.setAttribute("aria-expanded","false");document.body.classList.remove("lock")}
+b.addEventListener("click",o);d.querySelectorAll("[data-close],nav a,.small a").forEach(function(x){x.addEventListener("click",c)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")c()});})();
 document.addEventListener("click",function(e){var el=e.target.closest("[data-track]");if(!el)return;var n=el.getAttribute("data-track");try{if(window.clarity)clarity("event",n);if(window.gtag)gtag("event",n,{link_url:el.href||""});}catch(_){}});
 </script>
 </body>
