@@ -6,6 +6,7 @@ O Points de Santos é um guia local mantido pela Lisboa Solutions. Os conteúdos
 
 ## Páginas principais
 - [Página inicial](https://pointsdesantos.com.br/): visão geral dos points de Santos por categoria e bairro, temporada de verão e perguntas frequentes.
+- [Réveillon em Santos](https://pointsdesantos.com.br/reveillon-santos/): guia da virada 2026/2027 — onde ver a queima de fogos na orla, programação oficial, trânsito, como chegar e onde jantar.
 
 ## Contexto
 - Alta temporada: de dezembro a março, com picos no Réveillon e no Carnaval.
