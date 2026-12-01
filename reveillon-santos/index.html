@@ -151,6 +151,38 @@
             "@type": "Answer",
             "text": "O ideal é descer antes do dia 30 ou de madrugada. A Ecovias orienta evitar principalmente a tarde do dia 31 de dezembro, horário de maior concentração no Sistema Anchieta-Imigrantes. Consulte as condições em tempo real antes de sair."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Que horas devo chegar à orla de Santos no Réveillon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O ideal é chegar antes das 22h, principalmente no Gonzaga e no Boqueirão, que lotam primeiro. Na última virada, a avenida da praia foi bloqueada a partir das 21h e o movimento cresce muito depois das 22h."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde estacionar no Réveillon em Santos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não estacione na orla. Na última virada, ficou proibido estacionar na avenida da praia entre os canais 3 e 5 e nas alamedas de acesso à areia entre os canais 1 e 6, das 9h do dia 31 às 6h do dia 1º. Prefira deixar o carro em vias internas, longe dos trechos sinalizados, ou ir de transporte público ou aplicativo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde fica menos lotado para ver os fogos em Santos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os trechos mais tranquilos costumam ser o Embaré, a Aparecida e a Ponta da Praia, mais distantes do palco principal no Gonzaga. Como os fogos saem de balsas espalhadas no mar, a vista é boa ao longo de toda a orla."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pode levar garrafa de vidro para a praia no Réveillon de Santos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não é recomendado. Na última edição, a Prefeitura proibiu a venda e o consumo de bebidas alcoólicas em recipientes de vidro na orla durante a virada. Leve latas ou copos plásticos."
+          }
         }
       ]
     }
@@ -329,6 +361,10 @@ body.lock{overflow:hidden}
 .partner-lite p{color:var(--muted);font-size:.92rem;max-width:620px}
 .partner-lite a{color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 @media (min-width:768px){.menu-btn{display:none}}
+
+.mapa{margin:22px 0 8px}
+.mapa svg{width:100%;height:auto;border-radius:16px}
+.mapa figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
 </style>
 </head>
 <body>
@@ -401,10 +437,37 @@ body.lock{overflow:hidden}
         <li><b>Balsas:</b> dez embarcações a cerca de 400 metros da areia, para a queima ser vista ao longo de toda a orla.</li>
         <li><b>Público:</b> cerca de 1 milhão de pessoas, entre moradores e turistas.</li>
       </ul>
+      <h3>Programação gratuita espalhada pela orla</h3>
+      <p>Além do palco principal, na última virada as <b>Tendas de Verão</b> funcionaram nas praias da Pompéia, do Gonzaga e do Boqueirão, com atrações das 20h às 2h do dia 31. A edição 2026/2027 ainda será confirmada.</p>
       <p class="src">Fontes: Prefeitura de Santos e imprensa regional (ABC do ABC, Diário do Litoral). Programação oficial: <a href="https://www.santos.sp.gov.br/" rel="noopener" target="_blank">santos.sp.gov.br</a>.</p>
 
       <h2 id="fogos">Onde ver a queima de fogos</h2>
       <p>Como os fogos saem de balsas espalhadas no mar, dá para assistir de qualquer trecho da orla. A escolha é mais sobre o clima que você quer:</p>
+      <figure class="mapa" aria-labelledby="mapa-t">
+        <svg viewBox="0 0 760 340" role="img" aria-labelledby="mapa-t mapa-d">
+          <title id="mapa-t">Mapa esquemático da orla de Santos no Réveillon</title>
+          <desc id="mapa-d">Orla de Santos do José Menino à Ponta da Praia, com os canais de 1 a 7, os bairros, o palco principal no Gonzaga e as balsas de fogos no mar.</desc>
+          <rect width="760" height="340" rx="16" fill="#0B1F33"/>
+          <path d="M0 0H760V150C620 150 520 175 430 200C320 230 180 245 0 250Z" fill="#102a45"/>
+          <text x="22" y="34" fill="#8fa3b8" font-size="15" font-family="Inter,Arial" letter-spacing="2">MAR</text>
+          <circle cx="28" cy="58" r="7" fill="#C9A96E"/><text x="42" y="64" fill="#C9A96E" font-size="16" font-family="Inter,Arial">balsas de fogos (~400 m)</text>
+          <g fill="#C9A96E"><circle cx="110" cy="205" r="7"/><circle cx="200" cy="192" r="7"/><circle cx="290" cy="178" r="7"/><circle cx="380" cy="160" r="7"/><circle cx="460" cy="146" r="7"/><circle cx="540" cy="128" r="7"/><circle cx="610" cy="112" r="7"/><circle cx="680" cy="104" r="7"/><circle cx="155" cy="222" r="6"/><circle cx="505" cy="150" r="6"/></g>
+          <path d="M0 250C180 245 320 230 430 200C520 175 620 150 760 150" fill="none" stroke="#e8dcc0" stroke-width="12" stroke-linecap="round"/>
+          <path d="M0 263C180 258 320 243 430 213C520 188 620 163 760 163" fill="none" stroke="#3f8f5a" stroke-width="7" opacity=".85"/>
+          <g stroke="#7fb2d9" stroke-width="2" opacity=".6"><line x1="60" y1="262" x2="60" y2="292"/><line x1="170" y1="259" x2="170" y2="292"/><line x1="280" y1="248" x2="280" y2="292"/><line x1="380" y1="228" x2="380" y2="292"/><line x1="470" y1="203" x2="470" y2="292"/><line x1="565" y1="178" x2="565" y2="292"/><line x1="660" y1="164" x2="660" y2="292"/></g>
+          <g fill="#cfe3f3" font-size="13" font-weight="600" font-family="Inter,Arial"><g transform="translate(60 280)"><rect x="-16" y="-12" width="32" height="20" rx="10" fill="#0B1F33" stroke="#7fb2d9"/><text y="3" text-anchor="middle">C1</text></g><g transform="translate(170 277)"><rect x="-16" y="-12" width="32" height="20" rx="10" fill="#0B1F33" stroke="#7fb2d9"/><text y="3" text-anchor="middle">C2</text></g><g transform="translate(280 266)"><rect x="-16" y="-12" width="32" height="20" rx="10" fill="#0B1F33" stroke="#7fb2d9"/><text y="3" text-anchor="middle">C3</text></g><g transform="translate(380 246)"><rect x="-16" y="-12" width="32" height="20" rx="10" fill="#0B1F33" stroke="#7fb2d9"/><text y="3" text-anchor="middle">C4</text></g><g transform="translate(470 221)"><rect x="-16" y="-12" width="32" height="20" rx="10" fill="#0B1F33" stroke="#7fb2d9"/><text y="3" text-anchor="middle">C5</text></g><g transform="translate(565 196)"><rect x="-16" y="-12" width="32" height="20" rx="10" fill="#0B1F33" stroke="#7fb2d9"/><text y="3" text-anchor="middle">C6</text></g><g transform="translate(660 182)"><rect x="-16" y="-12" width="32" height="20" rx="10" fill="#0B1F33" stroke="#7fb2d9"/><text y="3" text-anchor="middle">C7</text></g></g>
+          <g font-family="Georgia,serif" font-size="19" fill="#ffffff"><text x="10" y="318" text-anchor="start">J. Menino</text><text x="225" y="318" text-anchor="middle">Gonzaga</text><text x="330" y="318" text-anchor="middle">Boqueirão</text><text x="425" y="318" text-anchor="middle">Embaré</text><text x="517" y="318" text-anchor="middle">Aparecida</text><text x="750" y="318" text-anchor="end">Ponta da Praia</text></g>
+          <g transform="translate(205 222)"><rect x="-34" y="-17" width="68" height="26" rx="6" fill="#C9A96E"/><text x="0" y="2" text-anchor="middle" font-size="14" font-family="Inter,Arial" font-weight="700" fill="#0B1F33">PALCO</text></g>
+          <g font-family="Inter,Arial" font-size="15" text-anchor="middle">
+            <rect x="300" y="18" width="200" height="30" rx="15" fill="#5a2a2a"/><text x="400" y="38" fill="#ffd9c7">Mais cheio</text>
+            <rect x="520" y="18" width="220" height="30" rx="15" fill="#1f4a36"/><text x="630" y="38" fill="#cdeedd">Mais tranquilo</text>
+          </g>
+          <path d="M400 48 L270 205" stroke="#ffb59a" stroke-width="2" stroke-dasharray="4 5" fill="none" opacity=".7"/>
+          <path d="M630 48 L560 150" stroke="#9fe0bf" stroke-width="2" stroke-dasharray="4 5" fill="none" opacity=".7"/>
+        </svg>
+        <figcaption>Mapa esquemático, fora de escala, baseado na última edição (2025/2026). A posição do palco e das balsas de 2026/2027 será confirmada pela Prefeitura.</figcaption>
+      </figure>
+
       <div class="spots">
         <div class="spot"><span class="tag">Canais 2–3</span><h3>Gonzaga</h3><p>Perto do palco principal. É o trecho mais cheio e animado: chegue cedo e combine um ponto de encontro.</p></div>
         <div class="spot"><span class="tag">Canais 3–4</span><h3>Boqueirão</h3><p>Ainda no centro da festa, com muito movimento e boa estrutura de quiosques e restaurantes por perto.</p></div>
@@ -440,6 +503,34 @@ body.lock{overflow:hidden}
       <p class="note">Os horários e modelos das operações da Ecovias são definidos perto das datas e podem mudar conforme o tráfego. Atualizaremos com a programação oficial de 2026/2027.</p>
       <p class="src">Fontes: Ecovias, via imprensa (DGABC, Gazeta SP).</p>
 
+      <h2 id="regras">Regras na praia na noite da virada</h2>
+      <p>Na última edição, a Prefeitura definiu regras especiais para a orla. Devem se repetir, mas confira a versão oficial de 2026/2027:</p>
+      <ul>
+        <li><b>Sem vidro:</b> bebidas alcoólicas não podiam ser vendidas nem consumidas em recipientes de vidro. Leve latas ou copos plásticos.</li>
+        <li><b>Sem tendas e barracas:</b> a montagem nos jardins e na faixa de areia ficou proibida das 8h do dia 31 às 6h do dia 1º.</li>
+        <li><b>Ambulantes:</b> funcionaram até as 22h do dia 31, sem venda de bebidas em vidro a partir das 21h.</li>
+        <li><b>Quiosques da orla:</b> funcionaram até as 3h30.</li>
+        <li><b>Som:</b> caixas de som que perturbem quem está em volta podem ser apreendidas pela fiscalização.</li>
+      </ul>
+
+      <h2 id="transporte">Transporte na noite da virada</h2>
+      <ul>
+        <li><b>Ônibus:</b> as linhas que passam pela orla seguem desvios durante os bloqueios. Confira o itinerário antes de sair.</li>
+        <li><b>Aplicativo e táxi:</b> com a avenida da praia fechada, combine o embarque e o desembarque em ruas paralelas, a algumas quadras da orla. Depois dos fogos, a procura dispara: se puder, espere o movimento diminuir ou caminhe até um ponto mais afastado.</li>
+        <li><b>A pé ou de bicicleta:</b> para quem está hospedado perto da orla, costuma ser o jeito mais rápido.</li>
+      </ul>
+      <p class="note">Horários especiais de ônibus e VLT para 2026/2027 serão incluídos aqui assim que divulgados.</p>
+
+      <h2 id="chuva">E se chover?</h2>
+      <ul>
+        <li>A festa na orla acontece com chuva. Leve capa de chuva: guarda-chuva atrapalha a visão de todos na multidão.</li>
+        <li>Fogos podem ser adiados ou ajustados em caso de tempestade forte. Acompanhe os canais oficiais da Prefeitura no dia.</li>
+        <li>Para receber alertas da Defesa Civil por SMS, envie seu CEP para 40199.</li>
+      </ul>
+
+      <h2 id="festas">Festas e ceias pagas</h2>
+      <p>Hotéis, clubes e casas de Santos costumam anunciar festas e ceias de Réveillon ao longo de dezembro. Estamos reunindo as opções com data, local e ingresso confirmados pelos organizadores e vamos publicá-las aqui.</p>
+
       <h2 id="jantar">Onde jantar e brindar na virada</h2>
       <p>Os restaurantes do Gonzaga, do Boqueirão e da Ponta da Praia costumam montar ceia ou cardápio especial de Réveillon. Para aproveitar sem susto:</p>
       <ul>
@@ -468,6 +559,10 @@ body.lock{overflow:hidden}
         <details><summary>Onde jantar no Réveillon em Santos?</summary><p class="faq-a">Os restaurantes do Gonzaga, do Boqueirão e da Ponta da Praia costumam oferecer ceia ou cardápio especial de Réveillon, quase sempre com reserva antecipada e valor fixo por pessoa. Reserve com antecedência e confirme o horário de encerramento, já que muitos querem liberar os clientes para ver os fogos na praia.</p></details>
         <details><summary>As obras da orla de Santos vão atrapalhar o Réveillon?</summary><p class="faq-a">Não devem atrapalhar. Segundo a Prefeitura de Santos, as obras de revitalização da orla ficam suspensas de 19 de dezembro de 2026 a 31 de janeiro de 2027 por causa da temporada de verão. O trecho em obras até 18 de dezembro é a pista do lado da praia entre o Canal 1 e a Rua Almirante Custódio de Mello.</p></details>
         <details><summary>Qual o melhor horário para descer a serra no Réveillon?</summary><p class="faq-a">O ideal é descer antes do dia 30 ou de madrugada. A Ecovias orienta evitar principalmente a tarde do dia 31 de dezembro, horário de maior concentração no Sistema Anchieta-Imigrantes. Consulte as condições em tempo real antes de sair.</p></details>
+        <details><summary>Que horas devo chegar à orla de Santos no Réveillon?</summary><p class="faq-a">O ideal é chegar antes das 22h, principalmente no Gonzaga e no Boqueirão, que lotam primeiro. Na última virada, a avenida da praia foi bloqueada a partir das 21h e o movimento cresce muito depois das 22h.</p></details>
+        <details><summary>Onde estacionar no Réveillon em Santos?</summary><p class="faq-a">Não estacione na orla. Na última virada, ficou proibido estacionar na avenida da praia entre os canais 3 e 5 e nas alamedas de acesso à areia entre os canais 1 e 6, das 9h do dia 31 às 6h do dia 1º. Prefira deixar o carro em vias internas, longe dos trechos sinalizados, ou ir de transporte público ou aplicativo.</p></details>
+        <details><summary>Onde fica menos lotado para ver os fogos em Santos?</summary><p class="faq-a">Os trechos mais tranquilos costumam ser o Embaré, a Aparecida e a Ponta da Praia, mais distantes do palco principal no Gonzaga. Como os fogos saem de balsas espalhadas no mar, a vista é boa ao longo de toda a orla.</p></details>
+        <details><summary>Pode levar garrafa de vidro para a praia no Réveillon de Santos?</summary><p class="faq-a">Não é recomendado. Na última edição, a Prefeitura proibiu a venda e o consumo de bebidas alcoólicas em recipientes de vidro na orla durante a virada. Leve latas ou copos plásticos.</p></details>
       </div>
       <div class="partner-lite">
         <span class="eyebrow">Para estabelecimentos</span>
