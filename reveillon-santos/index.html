@@ -16,7 +16,7 @@
 <meta property="og:title" content="Réveillon em Santos 2027: fogos, programação e onde ir">
 <meta property="og:description" content="Onde ver os fogos na orla, trânsito, como chegar e onde jantar na virada em Santos.">
 <meta property="og:url" content="https://pointsdesantos.com.br/reveillon-santos/">
-<meta property="og:image" content="https://pointsdesantos.com.br/assets/img/og-points-de-santos.jpg">
+<meta property="og:image" content="https://pointsdesantos.com.br/assets/img/og-reveillon-santos.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,7 +35,7 @@
       "inLanguage": "pt-BR",
       "datePublished": "2026-11-30",
       "dateModified": "2026-11-30",
-      "image": "https://pointsdesantos.com.br/assets/img/og-points-de-santos.jpg",
+      "image": ["https://pointsdesantos.com.br/assets/img/og-reveillon-santos.jpg","https://pointsdesantos.com.br/assets/img/reveillon-santos-casal-fogos.webp"],
       "mainEntityOfPage": "https://pointsdesantos.com.br/reveillon-santos/",
       "about": [{"@type": "City", "name": "Santos"}, {"@type": "Thing", "name": "Réveillon"}],
       "author": {"@id": "https://pointsdesantos.com.br/#org"},
@@ -181,7 +181,11 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255
 /* página interna */
 .top{position:relative;background:var(--navy)}
 .page-hero{background:var(--navy);color:#fff;padding:36px 0 64px;position:relative;overflow:hidden}
-.page-hero:before{content:"";position:absolute;inset:0;background:url(/assets/img/capa-orla-santos-noite.webp) center 70%/cover;opacity:.28}
+.hero-grid{display:grid;gap:28px}
+.hero-img{position:relative;border-radius:18px;overflow:hidden;margin:0;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.hero-img img{width:100%;height:auto}
+.hero-img figcaption{position:absolute;right:12px;bottom:10px;font-size:.66rem;color:rgba(255,255,255,.8);background:rgba(11,31,51,.55);padding:3px 8px;border-radius:99px}
+@media (min-width:768px){.hero-grid{grid-template-columns:1.25fr 1fr;align-items:center;gap:48px}.hero-img img{height:560px;object-fit:cover;object-position:center 62%}}
 .page-hero .wrap{position:relative}
 .crumbs{font-size:.78rem;color:#b9c2cc;margin-bottom:22px}
 .crumbs a:hover{color:var(--gold)}
@@ -231,9 +235,20 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255
   <section class="page-hero" aria-label="Título">
     <div class="wrap">
       <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> › Réveillon em Santos</nav>
-      <span class="eyebrow">Guia da virada · 31 de dezembro de 2026</span>
-      <h1>Réveillon em Santos 2027: <em>fogos, programação</em> e onde ir</h1>
-      <p class="upd">Atualizado em 30 de novembro de 2026 · Atualizaremos assim que a Prefeitura divulgar a programação oficial.</p>
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Guia da virada · 31 de dezembro de 2026</span>
+          <h1>Réveillon em Santos 2027: <em>fogos, programação</em> e onde ir</h1>
+          <p class="upd">Atualizado em 30 de novembro de 2026 · Atualizaremos assim que a Prefeitura divulgar a programação oficial.</p>
+        </div>
+        <figure class="hero-img">
+          <picture>
+            <source media="(max-width: 767px)" srcset="/assets/img/reveillon-santos-casal-fogos-mobile.webp">
+            <img src="/assets/img/reveillon-santos-casal-fogos.webp" alt="Casal vestido de branco brindando com espumante na areia, com queima de fogos dourados sobre o mar e a orla iluminada ao fundo" width="768" height="1376" fetchpriority="high">
+          </picture>
+          <figcaption>Imagem ilustrativa</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
