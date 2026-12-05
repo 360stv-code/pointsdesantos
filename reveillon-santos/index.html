@@ -25,8 +25,9 @@
 <meta property="og:image" content="https://pointsdesantos.com.br/assets/img/og-reveillon-santos.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">
 {
@@ -153,10 +154,10 @@
         },
         {
           "@type": "Question",
-          "name": "Quais são os melhores hotéis de alto padrão em Santos para o Réveillon?",
+          "name": "Quais são os hotéis 5 estrelas em Santos para o Réveillon?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Os hotéis de alto padrão mais bem avaliados de Santos são o Parque Balneário Hotel, na Av. Ana Costa, 555, a 30 metros da Praia do Gonzaga, e o Sheraton Santos Hotel, na Rua Guaiaó, 70, na Aparecida, a duas quadras da praia. No Réveillon, reserve com antecedência: a ocupação hoteleira chegou a 73% na última virada. Fotos e detalhes em pointsdesantos.com.br/hoteis-em-santos/."
+            "text": "Os hotéis 5 estrelas mais bem avaliados de Santos são o Parque Balneário Hotel, na Av. Ana Costa, 555, a 30 metros da Praia do Gonzaga, e o Sheraton Santos Hotel, na Rua Guaiaó, 70, na Aparecida, a duas quadras da praia. No Réveillon, reserve com antecedência: a ocupação hoteleira chegou a 73% na última virada."
           }
         },
         {
@@ -228,7 +229,15 @@
           "name": "Quanto custa o pedágio para descer a serra até Santos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Desde 1º de dezembro de 2026, o pedágio do Sistema Anchieta-Imigrantes é Free Flow: carro de passeio paga R$ 20,30 na descida e R$ 20,30 na subida, totalizando R$ 40,60 na ida e volta. Motos são isentas. Sem tag, o pagamento deve ser feito em até 30 dias pelo site ou aplicativo Pedágio Digital, por Pix ou cartão."
+            "text": "Desde 1º de dezembro de 2026, o pedágio do Sistema Anchieta-Imigrantes é Free Flow: carro de passeio paga R$ 20,30 na descida e R$ 20,30 na subida, totalizando R$ 40,60 na ida e volta. Motos são isentas. Com tag (Sem Parar, ConectCar, Veloe), a cobrança é automática. Sem tag, o pagamento deve ser feito em até 30 dias pelo portal Siga Fácil (sigafacil.sp.gov.br) ou pelo Pedágio Digital, por Pix ou cartão."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é o Siga Fácil na Imigrantes e na Anchieta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Siga Fácil é o nome do pedágio eletrônico Free Flow do Governo de São Paulo, em operação no Sistema Anchieta-Imigrantes desde 1º de dezembro de 2026. Não há cancelas: pórticos leem a tag ou a placa. Carro paga R$ 20,30 em cada sentido. Sem tag, pague em até 30 dias em sigafacil.sp.gov.br, por Pix ou cartão. A Ecovias não envia cobrança por WhatsApp ou SMS."
           }
         },
         {
@@ -388,28 +397,40 @@
     },
     {
       "@type": "Hotel",
-      "@id": "https://pointsdesantos.com.br/hoteis-em-santos/#parque-balneario",
       "name": "Parque Balneário Hotel Santos",
-      "url": "https://pointsdesantos.com.br/hoteis-em-santos/#parque-balneario",
+      "starRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Av. Ana Costa, 555",
         "addressLocality": "Santos",
         "addressRegion": "SP",
         "addressCountry": "BR"
+      },
+      "containedInPlace": {
+        "@type": "Place",
+        "name": "Gonzaga, Santos"
       }
     },
     {
       "@type": "Hotel",
-      "@id": "https://pointsdesantos.com.br/hoteis-em-santos/#sheraton-santos",
       "name": "Sheraton Santos Hotel",
-      "url": "https://pointsdesantos.com.br/hoteis-em-santos/#sheraton-santos",
+      "starRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Rua Guaiaó, 70",
         "addressLocality": "Santos",
         "addressRegion": "SP",
         "addressCountry": "BR"
+      },
+      "containedInPlace": {
+        "@type": "Place",
+        "name": "Aparecida, Santos"
       }
     }
   ]
@@ -418,15 +439,10 @@
 
 <style>
 
-@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin-wght-normal.woff2) format("woff2")}
-@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
-@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
-@font-face{font-family:'Inter Fallback';src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:106.8%;ascent-override:90.71%;descent-override:22.59%;line-gap-override:0%}
-@font-face{font-family:'Cormorant Fallback';src:local("Times New Roman"),local("Liberation Serif"),local("Times");size-adjust:97.28%;ascent-override:94.98%;descent-override:29.5%;line-gap-override:0%}
 :root{
   --navy:#0B1F33; --navy-2:#122a44; --gold:#C9A96E; --gold-2:#e2c995;
-  --cream:#F7F3EC; --gold-ink:#7d5f27; --ink:#1b2430; --muted:#5d6b7a; --line:rgba(201,169,110,.28);
-  --serif:'Cormorant Garamond','Cormorant Fallback',Georgia,serif; --sans:Inter,'Inter Fallback',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  --cream:#F7F3EC; --ink:#1b2430; --muted:#5d6b7a; --line:rgba(201,169,110,.28);
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
   --r:14px; --max:1160px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -560,7 +576,7 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255
 .spot{background:#fff;border:1px solid #ece5d8;border-radius:var(--r);padding:18px 20px}
 .spot h3{margin:0 0 4px}
 .spot p{margin:0;font-size:.93rem}
-.spot .tag{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);font-weight:600}
+.spot .tag{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
 .cta-box{background:var(--navy);color:#e9e3d8;border-radius:18px;padding:30px 26px;margin:36px 0}
 .cta-box h3{color:#fff;margin-top:0}
 .cta-box p{color:#c9d1d9}
@@ -589,7 +605,6 @@ footer{background:var(--navy);padding-bottom:calc(32px + env(safe-area-inset-bot
 body.lock{overflow:hidden}
 .partner-lite{border-top:1px solid #e3dccd;padding:40px 0 8px;display:flex;flex-direction:column;gap:10px}
 .partner-lite h2{font-size:1.6rem;margin:0}
-.partner-lite .eyebrow{color:var(--gold-ink)}
 .partner-lite p{color:var(--muted);font-size:.92rem;max-width:620px}
 .partner-lite a{color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 @media (min-width:768px){.menu-btn{display:none}}
@@ -614,59 +629,13 @@ body.lock{overflow:hidden}
 .gold-box ul{margin:0;padding-left:18px}.article .gold-box li,.article .gold-box b,.article .gold-box p{margin:4px 0;color:var(--cream)}.article .gold-box b{color:var(--gold-2)}
 .routemap{background:#fff;border:1px solid #ece5d8;border-radius:var(--r);padding:8px;margin:18px 0}
 .routemap svg{width:100%;height:auto;display:block}
-
-.selo{display:inline-flex;align-items:center;gap:6px;font-size:.7rem;font-weight:600;letter-spacing:.04em;padding:4px 10px 4px 7px;border-radius:99px;line-height:1.2;vertical-align:middle}
-.selo svg{width:15px;height:15px;flex:none}
-.selo-rec{background:#fff;color:#0B1F33;border:1px solid #d9c49c}.selo-rec svg{color:#7d5f27}
-.selo-parc{background:#C9A96E;color:#0B1F33}.selo-parc svg{color:#0B1F33}
-.hotel-car{position:relative;margin:-6px -8px 14px}
-.car-track{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:12px;outline:none}
-.car-track::-webkit-scrollbar{display:none}
-.car-track figure{flex:0 0 58%;margin:0;scroll-snap-align:start;position:relative;border-radius:12px;overflow:hidden;aspect-ratio:3/2}
-.car-track picture{display:block;height:100%}
-.car-track img{width:100%;height:100%;object-fit:cover;display:block}
-.car-track figcaption{position:absolute;left:8px;bottom:8px;background:rgba(11,31,51,.78);color:#F7F3EC;font-size:.72rem;padding:3px 9px;border-radius:99px}
-.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:0;background:rgba(247,243,236,.92);color:#0B1F33;font-size:1.5rem;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2)}
-.car-btn.prev{left:10px}.car-btn.next{right:10px}
-.hotel-facts{margin:10px 0 0;padding-left:18px;font-size:.93rem}
-.hotel-facts li{margin:4px 0}
-.hcard{background:#fff;border:1px solid #ece5d8;border-radius:var(--r);padding:18px 20px;margin:22px 0;scroll-margin-top:90px}
-.hcard h2{margin:8px 0 2px!important;font-size:clamp(1.7rem,4vw,2.2rem)!important}
-.hcard .meta{font-size:.82rem;color:var(--muted);margin:0 0 10px}
-.hcard .cta{display:inline-flex;margin-top:14px;height:44px;padding:0 20px;border-radius:99px;background:var(--navy);color:#fff;font-weight:600;font-size:.88rem;align-items:center}
-.hcard .cta:hover{background:#122a44}
-.cmp{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff;border-radius:var(--r);overflow:hidden;margin:10px 0 6px}
-.cmp th,.cmp td{text-align:left;padding:10px 12px;border-bottom:1px solid #ece5d8;vertical-align:top}
-.cmp th{background:var(--navy);color:#F7F3EC;font-weight:600;font-size:.78rem}
-.cmp-wrap{overflow-x:auto}
-.hmini{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:start;background:#fff;border:1px solid #ece5d8;border-radius:var(--r);padding:12px;color:inherit}
-.hmini img{width:118px;height:118px;object-fit:cover;border-radius:10px;display:block}
-.hmini h3{margin:6px 0 2px!important;font-size:1.25rem!important}
-.hmini p{margin:0;font-size:.86rem;color:var(--muted)}
-.hmini .go{display:inline-block;margin-top:6px;font-size:.82rem;font-weight:600;color:var(--navy);text-decoration:underline;text-underline-offset:3px}
-.hmini-list{display:grid;gap:12px;margin:16px 0}
-.stay{display:grid;gap:16px;margin-top:36px}
-.stay a.hnews{display:block;background:#fff;border:1px solid #ece5d8;border-radius:var(--r);overflow:hidden;color:inherit;transition:.25s}
-.stay a.hnews:hover{border-color:var(--gold);transform:translateY(-2px)}
-.hnews figure{margin:0;aspect-ratio:16/9;overflow:hidden}.hnews picture{display:block;height:100%}
-.hnews img{width:100%;height:100%;object-fit:cover;display:block}
-.hnews .tx{padding:18px 20px 22px}
-.hnews h3{font-family:var(--serif);font-size:1.6rem;color:var(--navy);margin:10px 0 4px;line-height:1.1}
-.hnews p{color:var(--muted);font-size:.93rem;margin:0}
-.hnews .bairro{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#7d5f27;font-weight:600;margin-top:10px}
-.stay-more{display:inline-block;margin-top:22px;font-weight:600;color:var(--navy);text-decoration:underline;text-underline-offset:4px}
-@media(min-width:768px){.stay{grid-template-columns:1fr 1fr}.hmini-list{grid-template-columns:1fr 1fr}}
-@media(max-width:767px){.car-track figure{flex-basis:86%}.car-btn{display:none}}
-@media(max-width:600px){.cmp th:nth-child(4),.cmp td:nth-child(4){display:none}.cmp th,.cmp td{padding:9px 8px}}
-footer .cols a{display:inline-block;padding:5px 0}
-.faq .eyebrow{color:#7d5f27}
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="/">
+    <a class="brand" href="/" aria-label="Points de Santos — página inicial">
       <svg viewBox="0 0 88 96" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M44 10C28.5 10 17 21.8 17 37c0 19 27 51 27 51s27-32 27-51C71 21.8 59.5 10 44 10Z"/><path d="M37 52V24h9a8 8 0 0 1 0 16h-9"/><path d="M27 50c5.5-4 11-4 16.5 0s11 4 16.5 0"/></g></svg>
       <span><b>Points</b><small>DE SANTOS</small></span>
     </a>
@@ -674,13 +643,12 @@ footer .cols a{display:inline-block;padding:5px 0}
       <a href="/#categorias">Categorias</a>
       <a href="/#bairros">Bairros</a>
       <a href="/reveillon-santos/">Réveillon</a>
-      <a href="/hoteis-em-santos/">Hotéis</a>
       <a href="#faq">Dúvidas</a>
     </nav>
     <button class="menu-btn" type="button" aria-label="Abrir menu" aria-controls="drawer" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M9 17h11"/></svg></button>
   </div>
 </header>
-<div class="drawer" id="drawer" aria-hidden="true" inert>
+<div class="drawer" id="drawer" aria-hidden="true">
   <div class="scrim" data-close></div>
   <div class="panel" role="dialog" aria-label="Menu">
     <button class="close" type="button" aria-label="Fechar menu" data-close>×</button>
@@ -688,7 +656,6 @@ footer .cols a{display:inline-block;padding:5px 0}
       <a href="/#categorias">Categorias</a>
       <a href="/#bairros">Bairros</a>
       <a href="/reveillon-santos/">Réveillon em Santos</a>
-      <a href="/hoteis-em-santos/">Hotéis em Santos</a>
       <a href="/#temporada">Temporada de verão</a>
       <a href="/#faq-t">Perguntas frequentes</a>
     </nav>
@@ -769,7 +736,7 @@ footer .cols a{display:inline-block;padding:5px 0}
       </figure>
 
       <div class="spots">
-        <div class="spot"><span class="tag">Canais 2–3</span><h3>Gonzaga</h3><p>Perto do palco principal. É o trecho mais cheio e animado: chegue cedo e combine um ponto de encontro.</p></div>
+        <div class="spot"><span class="tag">Canais 2–3</span><h3>Gonzaga</h3><p>Perto do palco principal. É o trecho mais cheio e animado: chegue cedo e combine um ponto de encontro, como a Praça das Bandeiras.</p></div>
         <div class="spot"><span class="tag">Canais 3–4</span><h3>Boqueirão</h3><p>Ainda no centro da festa, com muito movimento e boa estrutura de quiosques e restaurantes por perto.</p></div>
         <div class="spot"><span class="tag">Canais 4–6</span><h3>Embaré e Aparecida</h3><p>Mais longe do palco, costumam ser mais tranquilos, uma boa opção para famílias e crianças.</p></div>
         <div class="spot"><span class="tag">Canais 6–7</span><h3>Ponta da Praia</h3><p>Vista ampla da baía, com a orla em curva. Bom para quem quer ver a queima de longe e com menos aperto.</p></div>
@@ -797,15 +764,17 @@ footer .cols a{display:inline-block;padding:5px 0}
         <img src="/assets/img/descida-serra-transito-anchieta-imigrantes.webp" alt="Congestionamento de carros na descida da serra pelo Sistema Anchieta-Imigrantes rumo ao litoral" width="1000" height="545" loading="lazy" style="width:100%;height:auto;border-radius:16px">
         <figcaption>Fila na descida da serra em período de feriado. Imagem: câmera da Ecovias (divulgação).</figcaption>
       </figure>
-      <div class="resumo" id="pedagio" style="margin-bottom:18px"><p><b>Novo em 2026: pedágio Free Flow na serra.</b> Desde 1º de dezembro de 2026, o Sistema Anchieta-Imigrantes não tem mais praça de pedágio com cancela. A cobrança é feita por pórticos eletrônicos, e o valor foi dividido: carro de passeio paga <b>R$ 20,30 na descida e R$ 20,30 na subida</b>. O total da ida e volta continua R$ 40,60, mas agora também se paga para voltar a São Paulo. Motos seguem isentas.</p></div>
+      <div class="resumo" id="pedagio" style="margin-bottom:18px"><p><b>Novo em 2026: pedágio Free Flow (Siga Fácil) na serra.</b> Desde 1º de dezembro de 2026, com o sistema Siga Fácil do Governo de SP, o Sistema Anchieta-Imigrantes não tem mais praça de pedágio com cancela. A cobrança é feita por pórticos eletrônicos, e o valor foi dividido: carro de passeio paga <b>R$ 20,30 na descida e R$ 20,30 na subida</b>. O total da ida e volta continua R$ 40,60, mas agora também se paga para voltar a São Paulo. Motos seguem isentas.</p></div>
       <ul>
         <li><b>Onde ficam os pórticos:</b> Imigrantes km 29 (sentido litoral) e km 37 (sentido capital); Anchieta km 33 (nos dois sentidos).</li>
         <li><b>Com tag</b> (Sem Parar, ConectCar e outras): a cobrança é automática.</li>
-        <li><b>Sem tag:</b> pague em até 30 dias após cada passagem, por Pix ou cartão, no site pedagiodigital.com, no aplicativo Pedágio Digital ou nos totens de atendimento. As passagens também aparecem no app CNH do Brasil.</li>
+        <li><b>Sem tag:</b> pague em até 30 dias após cada passagem, por Pix ou cartão, no portal oficial Siga Fácil (sigafacil.sp.gov.br), no site pedagiodigital.com, no aplicativo Pedágio Digital ou nos totens de atendimento. As passagens também aparecem no app CNH do Brasil.</li>
         <li><b>Atenção:</b> não pagar no prazo é evasão de pedágio, infração grave com multa de R$ 195,23 e 5 pontos na CNH.</li>
+        <li><b>Cuidado com golpes:</b> a Ecovias não envia cobrança de pedágio por WhatsApp, SMS ou e-mail. Pague só pelos canais oficiais.</li>
+        <li><b>Atendimento Ecovias:</b> 0800 019 7878.</li>
         <li><b>Quem desceu entre 15 e 30 de novembro</b> pagando a tarifa cheia tem a subida isenta automaticamente, se voltar até 28 de fevereiro de 2027.</li>
       </ul>
-      <p class="src">Fontes: Ecovias Imigrantes e Governo de SP, via imprensa (Revista Business, Vrum, SETCESP).</p>
+      <p class="src">Fontes: Ecovias Imigrantes, Artesp e Governo de SP (Siga Fácil), via imprensa (Revista Business, Vrum, SETCESP, SBT News).</p>
       <p>A descida da serra é o maior gargalo da virada. O Sistema Anchieta-Imigrantes, operado pela Ecovias, costuma ter longos congestionamentos nos dias 30 e 31 de dezembro. Na última temporada, a previsão para o período do Réveillon (30/12 a 5/1) era de 329 mil a 506 mil veículos rumo ao litoral.</p>
       <ul>
         <li><b>Evite a tarde do dia 31:</b> é a orientação da própria concessionária, por ser o horário de maior concentração.</li>
@@ -901,7 +870,7 @@ footer .cols a{display:inline-block;padding:5px 0}
       <ul>
         <li><b>Hospedagem confirmada:</b> a Prefeitura prevê quase 3,9 milhões de turistas na temporada.</li>
         <li><b>Tanque cheio antes da serra</b>, água e lanche no carro: um congestionamento na descida pode passar de 3 horas.</li>
-        <li><b>Consulte a Ecovias e o Waze ou Google Maps</b> antes de sair; as operações mudam conforme o tráfego.</li>
+        <li><b>Consulte a Ecovias (0800 019 7878) e o Waze ou Google Maps</b> antes de sair; as operações mudam conforme o tráfego.</li>
         <li><b>Pague o Free Flow</b> em até 30 dias para evitar multa.</li>
         <li><b>Chegou?</b> Deixe o carro na garagem: na noite do dia 31, a orla é bloqueada.</li>
       </ul>
@@ -932,12 +901,13 @@ footer .cols a{display:inline-block;padding:5px 0}
         <li>Para receber alertas da Defesa Civil por SMS, envie seu CEP para 40199.</li>
       </ul>
 
-      <h2 id="hoteis">Onde se hospedar: hotéis de alto padrão em Santos</h2>
-      <p>Para quem vem de fora e quer conforto perto da orla, estes são os dois hotéis de alto padrão mais bem avaliados da cidade. No Réveillon, as diárias costumam ter estadia mínima e pacotes especiais; reserve o quanto antes.</p>
-      <div class="hmini-list">
-        <a class="hmini" href="/hoteis-em-santos/#parque-balneario" data-track="rv_hotel_parque"><picture><source media="(max-width: 767px)" srcset="/assets/img/parque-balneario-piscina-cobertura-mobile.webp"><img src="/assets/img/parque-balneario-piscina-cobertura.webp" alt="Piscina na cobertura do Parque Balneário Hotel Santos" width="800" height="533" loading="lazy" decoding="async"></picture><div><span class="selo selo-rec"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 .8l1.8 1.3 2.2-.1.7 2.1 1.8 1.3-.7 2.1.7 2.1-1.8 1.3-.7 2.1-2.2-.1L8 15.2l-1.8-1.3-2.2.1-.7-2.1-1.8-1.3.7-2.1-.7-2.1 1.8-1.3.7-2.1 2.2.1z"/><path d="M5.2 8.2l1.9 1.8 3.7-3.8" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Recomendação do guia</span><h3>Parque Balneário Hotel</h3><p>Gonzaga, a 30 m da praia e perto do palco da virada. Pacote de Réveillon com jantar em 30/12 e ceia em 31/12.</p><span class="go">Fotos, quartos e tarifas →</span></div></a>
-        <a class="hmini" href="/hoteis-em-santos/#sheraton-santos" data-track="rv_hotel_sheraton"><picture><source media="(max-width: 767px)" srcset="/assets/img/sheraton-santos-suite-sala-mobile.webp"><img src="/assets/img/sheraton-santos-suite-sala.webp" alt="Sala de suíte do Sheraton Santos Hotel com vista noturna da cidade" width="800" height="449" loading="lazy" decoding="async"></picture><div><span class="selo selo-rec"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 .8l1.8 1.3 2.2-.1.7 2.1 1.8 1.3-.7 2.1.7 2.1-1.8 1.3-.7 2.1-2.2-.1L8 15.2l-1.8-1.3-2.2.1-.7-2.1-1.8-1.3.7-2.1-.7-2.1 1.8-1.3.7-2.1 2.2.1z"/><path d="M5.2 8.2l1.9 1.8 3.7-3.8" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Recomendação do guia</span><h3>Sheraton Santos Hotel</h3><p>Aparecida, a 2 quadras da praia, ligado ao Praiamar Shopping. Piscina coberta aquecida.</p><span class="go">Fotos, quartos e tarifas →</span></div></a>
+      <h2 id="hoteis">Onde se hospedar: hotéis 5 estrelas em Santos</h2>
+      <p>Para quem vem de fora e quer conforto perto da orla, estes são os dois hotéis 5 estrelas mais bem avaliados da cidade. No Réveillon, as diárias costumam ter estadia mínima e pacotes especiais; reserve o quanto antes.</p>
+      <div class="spots">
+        <div class="spot"><span class="tag">Gonzaga · 30 m da praia</span><h3>Parque Balneário Hotel Santos</h3><p>Colado ao Shopping Parque Balneário e a poucos passos do palco da virada. Piscina na cobertura com vista para o mar. Há pacote de Réveillon 2027 anunciado, com jantar em 30/12 e ceia em 31/12; confira valores e regras no site do hotel.</p><p class="src" style="margin-top:8px">Av. Ana Costa, 555 · Gonzaga</p></div>
+        <div class="spot"><span class="tag">Aparecida · 2 quadras da praia</span><h3>Sheraton Santos Hotel</h3><p>O hotel mais bem avaliado da cidade pelos hóspedes, ao lado do Praiamar Shopping. Piscina coberta aquecida com vista panorâmica, academia e brinquedoteca. Fica perto da Ponta da Praia e do canal 5.</p><p class="src" style="margin-top:8px">R. Guaiaó, 70 · Aparecida · (13) 3278-1400</p></div>
       </div>
+      <p class="note">Disponibilidade e preços mudam a cada dia; consulte diretamente o hotel. O Points de Santos não tem parceria com esses hotéis.</p>
 
       <h2 id="festas">Festas e ceias de Réveillon em Santos</h2>
       <p>Festas com ceia e ingressos à venda para a virada 2026/2027, conferidas na página oficial de venda e no portal Turismo Santos. Lista em atualização.</p>
@@ -983,13 +953,14 @@ footer .cols a{display:inline-block;padding:5px 0}
         <details><summary>Dá para ir de carro até a orla de Santos no Réveillon?</summary><p class="faq-a">Não é recomendado. Na última virada, a avenida da praia foi bloqueada a partir das 21h no sentido José Menino–Ponta da Praia e a partir das 23h no sentido contrário, entre o Canal 1 e a Rua Carlos de Campos, com liberação prevista para as 5h. A orientação da CET-Santos é usar transporte público ou aplicativos.</p></details>
         <details><summary>Qual o melhor dia para descer a serra para o Réveillon em Santos?</summary><p class="faq-a">Pelo padrão da última virada, as melhores janelas são segunda (28/12) e terça (29/12) até as 13h. Evite quarta (30/12) entre 14h e 22h. Se for no dia 31, saia depois das 8h e chegue antes das 17h.</p></details>
         <details><summary>Qual o melhor horário para voltar de Santos depois do Ano Novo?</summary><p class="faq-a">Suba no dia 1º de janeiro de manhã, antes do meio-dia, ou na segunda (4/1) depois do almoço. O domingo (3/1) tende a ser o dia mais carregado na volta.</p></details>
-        <details><summary>Quais são os melhores hotéis de alto padrão em Santos para o Réveillon?</summary><p class="faq-a">Os hotéis de alto padrão mais bem avaliados de Santos são o Parque Balneário Hotel, na Av. Ana Costa, 555, a 30 metros da Praia do Gonzaga, e o Sheraton Santos Hotel, na Rua Guaiaó, 70, na Aparecida, a duas quadras da praia. No Réveillon, reserve com antecedência: a ocupação hoteleira chegou a 73% na última virada.</p></details>
+        <details><summary>Quais são os hotéis 5 estrelas em Santos para o Réveillon?</summary><p class="faq-a">Os hotéis 5 estrelas mais bem avaliados de Santos são o Parque Balneário Hotel, na Av. Ana Costa, 555, a 30 metros da Praia do Gonzaga, e o Sheraton Santos Hotel, na Rua Guaiaó, 70, na Aparecida, a duas quadras da praia. No Réveillon, reserve com antecedência: a ocupação hoteleira chegou a 73% na última virada.</p></details>
         <details><summary>Onde jantar no Réveillon em Santos?</summary><p class="faq-a">Os restaurantes do Gonzaga, do Boqueirão e da Ponta da Praia costumam oferecer ceia ou cardápio especial de Réveillon, quase sempre com reserva antecipada e valor fixo por pessoa. Reserve com antecedência e confirme o horário de encerramento, já que muitos querem liberar os clientes para ver os fogos na praia.</p></details>
         <details><summary>Quais festas de Réveillon pagas tem em Santos?</summary><p class="faq-a">Para a virada 2026/2027, já estão à venda, entre outras, a ceia do Novotel Santos Gonzaga (Av. Ana Costa, 473, das 20h às 0h30, a partir de R$ 989 por pessoa mais taxa) e a festa da Sival Eventos no Clube Vasco da Gama, na Ponta da Praia (Av. Rei Pelé, 503, das 22h às 3h, a partir de R$ 680 mais taxa) e o Chandon Tropical Réveillon no rooftop do Comfort Hotel, também na Ponta da Praia (Av. Rei Alberto I, 177, das 20h às 2h, R$ 950 por pessoa). Preços podem mudar; confira na página de venda.</p></details>
         <details><summary>As obras da orla de Santos vão atrapalhar o Réveillon?</summary><p class="faq-a">Não devem atrapalhar. Segundo a Prefeitura de Santos, as obras de revitalização da orla ficam suspensas de 19 de dezembro de 2026 a 31 de janeiro de 2027 por causa da temporada de verão. O trecho em obras até 18 de dezembro é a pista do lado da praia entre o Canal 1 e a Rua Almirante Custódio de Mello.</p></details>
         <details><summary>Qual o melhor horário para descer a serra no Réveillon?</summary><p class="faq-a">O ideal é descer antes do dia 30 ou de madrugada. A Ecovias orienta evitar principalmente a tarde do dia 31 de dezembro, horário de maior concentração no Sistema Anchieta-Imigrantes. Consulte as condições em tempo real antes de sair.</p></details>
         <details><summary>Onde passar o Ano Novo em Santos?</summary><p class="faq-a">A festa pública de Ano Novo em Santos acontece na orla, com queima de fogos à meia-noite a partir de 10 balsas no mar, confirmada no Diário Oficial. O Gonzaga, perto do palco, é o trecho mais animado; Embaré, Aparecida e Ponta da Praia costumam ser mais tranquilos. Quem prefere festa fechada encontra ceias e eventos pagos em hotéis, clubes e restaurantes da cidade.</p></details>
-        <details><summary>Quanto custa o pedágio para descer a serra até Santos?</summary><p class="faq-a">Desde 1º de dezembro de 2026, o pedágio do Sistema Anchieta-Imigrantes é Free Flow: carro de passeio paga R$ 20,30 na descida e R$ 20,30 na subida, totalizando R$ 40,60 na ida e volta. Motos são isentas. Sem tag, o pagamento deve ser feito em até 30 dias pelo site ou aplicativo Pedágio Digital, por Pix ou cartão.</p></details>
+        <details><summary>Quanto custa o pedágio para descer a serra até Santos?</summary><p class="faq-a">Desde 1º de dezembro de 2026, o pedágio do Sistema Anchieta-Imigrantes é Free Flow: carro de passeio paga R$ 20,30 na descida e R$ 20,30 na subida, totalizando R$ 40,60 na ida e volta. Motos são isentas. Com tag (Sem Parar, ConectCar, Veloe), a cobrança é automática. Sem tag, o pagamento deve ser feito em até 30 dias pelo portal Siga Fácil (sigafacil.sp.gov.br) ou pelo Pedágio Digital, por Pix ou cartão.</p></details>
+        <details><summary>O que é o Siga Fácil na Imigrantes e na Anchieta?</summary><p class="faq-a">Siga Fácil é o nome do pedágio eletrônico Free Flow do Governo de São Paulo, em operação no Sistema Anchieta-Imigrantes desde 1º de dezembro de 2026. Não há cancelas: pórticos leem a tag ou a placa. Carro paga R$ 20,30 em cada sentido. Sem tag, pague em até 30 dias em sigafacil.sp.gov.br, por Pix ou cartão. A Ecovias não envia cobrança por WhatsApp ou SMS.</p></details>
         <details><summary>Que horas devo chegar à orla de Santos no Réveillon?</summary><p class="faq-a">O ideal é chegar antes das 22h, principalmente no Gonzaga e no Boqueirão, que lotam primeiro. Na última virada, a avenida da praia foi bloqueada a partir das 21h e o movimento cresce muito depois das 22h.</p></details>
         <details><summary>Onde estacionar no Réveillon em Santos?</summary><p class="faq-a">Não estacione na orla. Na última virada, ficou proibido estacionar na avenida da praia entre os canais 3 e 5 e nas alamedas de acesso à areia entre os canais 1 e 6, das 9h do dia 31 às 6h do dia 1º. Prefira deixar o carro em vias internas, longe dos trechos sinalizados, ou ir de transporte público ou aplicativo.</p></details>
         <details><summary>Onde fica menos lotado para ver os fogos em Santos?</summary><p class="faq-a">Os trechos mais tranquilos costumam ser o Embaré, a Aparecida e a Ponta da Praia, mais distantes do palco principal no Gonzaga. Como os fogos saem de balsas espalhadas no mar, a vista é boa ao longo de toda a orla.</p></details>
@@ -1009,10 +980,10 @@ footer .cols a{display:inline-block;padding:5px 0}
   <div class="wrap">
     <div class="cols">
       <div>
-        <a class="brand" href="/"><svg viewBox="0 0 88 96" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M44 10C28.5 10 17 21.8 17 37c0 19 27 51 27 51s27-32 27-51C71 21.8 59.5 10 44 10Z"/><path d="M37 52V24h9a8 8 0 0 1 0 16h-9"/><path d="M27 50c5.5-4 11-4 16.5 0s11 4 16.5 0"/></g></svg><span><b>Points</b><small>DE SANTOS</small></span></a>
+        <a class="brand" href="/" aria-label="Points de Santos"><svg viewBox="0 0 88 96" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M44 10C28.5 10 17 21.8 17 37c0 19 27 51 27 51s27-32 27-51C71 21.8 59.5 10 44 10Z"/><path d="M37 52V24h9a8 8 0 0 1 0 16h-9"/><path d="M27 50c5.5-4 11-4 16.5 0s11 4 16.5 0"/></g></svg><span><b>Points</b><small>DE SANTOS</small></span></a>
         <p>O guia dos melhores bares, restaurantes, quiosques e docerias de Santos e da Baixada Santista.</p>
       </div>
-      <div><p><a href="/#categorias">Categorias</a></p><p><a href="/#bairros">Bairros</a></p><p><a href="/reveillon-santos/">Réveillon em Santos</a></p><p><a href="/hoteis-em-santos/">Hotéis em Santos</a></p></div>
+      <div><p><a href="/#categorias">Categorias</a></p><p><a href="/#bairros">Bairros</a></p><p><a href="/reveillon-santos/">Réveillon em Santos</a></p></div>
       <div><p><a href="/#parceiros">Para estabelecimentos</a></p><p><a href="mailto:360stv@gmail.com">Contato</a></p></div>
     </div>
     <p class="legal">© 2026 Points de Santos · Um projeto Lisboa Solutions. Todos os direitos reservados.</p>
@@ -1027,8 +998,8 @@ if (CLARITY_ID) {(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||
 if (GA4_ID) {var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id="+GA4_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",GA4_ID);}
 /* menu */
 (function(){var d=document.getElementById("drawer"),b=document.querySelector(".menu-btn");if(!d||!b)return;
-function o(){d.removeAttribute("inert");d.classList.add("open");d.setAttribute("aria-hidden","false");b.setAttribute("aria-expanded","true");document.body.classList.add("lock")}
-function c(){d.setAttribute("inert","");d.classList.remove("open");d.setAttribute("aria-hidden","true");b.setAttribute("aria-expanded","false");document.body.classList.remove("lock")}
+function o(){d.classList.add("open");d.setAttribute("aria-hidden","false");b.setAttribute("aria-expanded","true");document.body.classList.add("lock")}
+function c(){d.classList.remove("open");d.setAttribute("aria-hidden","true");b.setAttribute("aria-expanded","false");document.body.classList.remove("lock")}
 b.addEventListener("click",o);d.querySelectorAll("[data-close],nav a,.small a").forEach(function(x){x.addEventListener("click",c)});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")c()});})();
 document.addEventListener("click",function(e){var el=e.target.closest("[data-track]");if(!el)return;var n=el.getAttribute("data-track");try{if(window.clarity)clarity("event",n);if(window.gtag)gtag("event",n,{link_url:el.href||""});}catch(_){}});
