@@ -25,9 +25,8 @@
 <meta property="og:image" content="https://pointsdesantos.com.br/assets/img/og-reveillon-santos.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 
 <script type="application/ld+json">
 {
@@ -154,10 +153,10 @@
         },
         {
           "@type": "Question",
-          "name": "Quais são os hotéis 5 estrelas em Santos para o Réveillon?",
+          "name": "Quais são os melhores hotéis de alto padrão em Santos para o Réveillon?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Os hotéis 5 estrelas mais bem avaliados de Santos são o Parque Balneário Hotel, na Av. Ana Costa, 555, a 30 metros da Praia do Gonzaga, e o Sheraton Santos Hotel, na Rua Guaiaó, 70, na Aparecida, a duas quadras da praia. No Réveillon, reserve com antecedência: a ocupação hoteleira chegou a 73% na última virada."
+            "text": "Os hotéis de alto padrão mais bem avaliados de Santos são o Parque Balneário Hotel, na Av. Ana Costa, 555, a 30 metros da Praia do Gonzaga, e o Sheraton Santos Hotel, na Rua Guaiaó, 70, na Aparecida, a duas quadras da praia. No Réveillon, reserve com antecedência: a ocupação hoteleira chegou a 73% na última virada."
           }
         },
         {
@@ -401,10 +400,6 @@
         "https://pointsdesantos.com.br/assets/img/parque-balneario-espreguicadeiras-vista-mar.webp",
         "https://pointsdesantos.com.br/assets/img/parque-balneario-ofuro-bar.webp"
       ],
-      "starRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Av. Ana Costa, 555",
@@ -427,10 +422,6 @@
         "https://pointsdesantos.com.br/assets/img/sheraton-santos-quarto-king.webp",
         "https://pointsdesantos.com.br/assets/img/sheraton-santos-suite-sala.webp"
       ],
-      "starRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Rua Guaiaó, 70",
@@ -449,10 +440,15 @@
 
 <style>
 
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:'Inter Fallback';src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:106.8%;ascent-override:90.71%;descent-override:22.59%;line-gap-override:0%}
+@font-face{font-family:'Cormorant Fallback';src:local("Times New Roman"),local("Liberation Serif"),local("Times");size-adjust:97.28%;ascent-override:94.98%;descent-override:29.5%;line-gap-override:0%}
 :root{
   --navy:#0B1F33; --navy-2:#122a44; --gold:#C9A96E; --gold-2:#e2c995;
-  --cream:#F7F3EC; --ink:#1b2430; --muted:#5d6b7a; --line:rgba(201,169,110,.28);
-  --serif:'Cormorant Garamond',Georgia,serif; --sans:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  --cream:#F7F3EC; --gold-ink:#7d5f27; --ink:#1b2430; --muted:#5d6b7a; --line:rgba(201,169,110,.28);
+  --serif:'Cormorant Garamond','Cormorant Fallback',Georgia,serif; --sans:Inter,'Inter Fallback',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
   --r:14px; --max:1160px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -586,7 +582,7 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255
 .spot{background:#fff;border:1px solid #ece5d8;border-radius:var(--r);padding:18px 20px}
 .spot h3{margin:0 0 4px}
 .spot p{margin:0;font-size:.93rem}
-.spot .tag{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.spot .tag{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);font-weight:600}
 .spot-hotel{grid-column:1/-1}
 .hotel-gal{display:grid;grid-template-columns:1.6fr 1fr;gap:8px;margin:-6px -8px 14px}
 .hotel-gal figure{margin:0;overflow:hidden;border-radius:12px;height:260px}
@@ -635,6 +631,7 @@ footer{background:var(--navy);padding-bottom:calc(32px + env(safe-area-inset-bot
 body.lock{overflow:hidden}
 .partner-lite{border-top:1px solid #e3dccd;padding:40px 0 8px;display:flex;flex-direction:column;gap:10px}
 .partner-lite h2{font-size:1.6rem;margin:0}
+.partner-lite .eyebrow{color:var(--gold-ink)}
 .partner-lite p{color:var(--muted);font-size:.92rem;max-width:620px}
 .partner-lite a{color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 @media (min-width:768px){.menu-btn{display:none}}
@@ -678,7 +675,7 @@ body.lock{overflow:hidden}
     <button class="menu-btn" type="button" aria-label="Abrir menu" aria-controls="drawer" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M9 17h11"/></svg></button>
   </div>
 </header>
-<div class="drawer" id="drawer" aria-hidden="true">
+<div class="drawer" id="drawer" aria-hidden="true" inert>
   <div class="scrim" data-close></div>
   <div class="panel" role="dialog" aria-label="Menu">
     <button class="close" type="button" aria-label="Fechar menu" data-close>×</button>
@@ -929,8 +926,8 @@ body.lock{overflow:hidden}
         <li>Para receber alertas da Defesa Civil por SMS, envie seu CEP para 40199.</li>
       </ul>
 
-      <h2 id="hoteis">Onde se hospedar: hotéis 5 estrelas em Santos</h2>
-      <p>Para quem vem de fora e quer conforto perto da orla, estes são os dois hotéis 5 estrelas mais bem avaliados da cidade. No Réveillon, as diárias costumam ter estadia mínima e pacotes especiais; reserve o quanto antes.</p>
+      <h2 id="hoteis">Onde se hospedar: hotéis de alto padrão em Santos</h2>
+      <p>Para quem vem de fora e quer conforto perto da orla, estes são os dois hotéis de alto padrão mais bem avaliados da cidade. No Réveillon, as diárias costumam ter estadia mínima e pacotes especiais; reserve o quanto antes.</p>
       <div class="spots spots-1">
         <div class="spot spot-hotel">
           <div class="hotel-car" aria-label="Galeria de fotos do Parque Balneário Hotel Santos">
@@ -1017,7 +1014,7 @@ body.lock{overflow:hidden}
         <details><summary>Dá para ir de carro até a orla de Santos no Réveillon?</summary><p class="faq-a">Não é recomendado. Na última virada, a avenida da praia foi bloqueada a partir das 21h no sentido José Menino–Ponta da Praia e a partir das 23h no sentido contrário, entre o Canal 1 e a Rua Carlos de Campos, com liberação prevista para as 5h. A orientação da CET-Santos é usar transporte público ou aplicativos.</p></details>
         <details><summary>Qual o melhor dia para descer a serra para o Réveillon em Santos?</summary><p class="faq-a">Pelo padrão da última virada, as melhores janelas são segunda (28/12) e terça (29/12) até as 13h. Evite quarta (30/12) entre 14h e 22h. Se for no dia 31, saia depois das 8h e chegue antes das 17h.</p></details>
         <details><summary>Qual o melhor horário para voltar de Santos depois do Ano Novo?</summary><p class="faq-a">Suba no dia 1º de janeiro de manhã, antes do meio-dia, ou na segunda (4/1) depois do almoço. O domingo (3/1) tende a ser o dia mais carregado na volta.</p></details>
-        <details><summary>Quais são os hotéis 5 estrelas em Santos para o Réveillon?</summary><p class="faq-a">Os hotéis 5 estrelas mais bem avaliados de Santos são o Parque Balneário Hotel, na Av. Ana Costa, 555, a 30 metros da Praia do Gonzaga, e o Sheraton Santos Hotel, na Rua Guaiaó, 70, na Aparecida, a duas quadras da praia. No Réveillon, reserve com antecedência: a ocupação hoteleira chegou a 73% na última virada.</p></details>
+        <details><summary>Quais são os melhores hotéis de alto padrão em Santos para o Réveillon?</summary><p class="faq-a">Os hotéis de alto padrão mais bem avaliados de Santos são o Parque Balneário Hotel, na Av. Ana Costa, 555, a 30 metros da Praia do Gonzaga, e o Sheraton Santos Hotel, na Rua Guaiaó, 70, na Aparecida, a duas quadras da praia. No Réveillon, reserve com antecedência: a ocupação hoteleira chegou a 73% na última virada.</p></details>
         <details><summary>Onde jantar no Réveillon em Santos?</summary><p class="faq-a">Os restaurantes do Gonzaga, do Boqueirão e da Ponta da Praia costumam oferecer ceia ou cardápio especial de Réveillon, quase sempre com reserva antecipada e valor fixo por pessoa. Reserve com antecedência e confirme o horário de encerramento, já que muitos querem liberar os clientes para ver os fogos na praia.</p></details>
         <details><summary>Quais festas de Réveillon pagas tem em Santos?</summary><p class="faq-a">Para a virada 2026/2027, já estão à venda, entre outras, a ceia do Novotel Santos Gonzaga (Av. Ana Costa, 473, das 20h às 0h30, a partir de R$ 989 por pessoa mais taxa) e a festa da Sival Eventos no Clube Vasco da Gama, na Ponta da Praia (Av. Rei Pelé, 503, das 22h às 3h, a partir de R$ 680 mais taxa) e o Chandon Tropical Réveillon no rooftop do Comfort Hotel, também na Ponta da Praia (Av. Rei Alberto I, 177, das 20h às 2h, R$ 950 por pessoa). Preços podem mudar; confira na página de venda.</p></details>
         <details><summary>As obras da orla de Santos vão atrapalhar o Réveillon?</summary><p class="faq-a">Não devem atrapalhar. Segundo a Prefeitura de Santos, as obras de revitalização da orla ficam suspensas de 19 de dezembro de 2026 a 31 de janeiro de 2027 por causa da temporada de verão. O trecho em obras até 18 de dezembro é a pista do lado da praia entre o Canal 1 e a Rua Almirante Custódio de Mello.</p></details>
@@ -1061,8 +1058,8 @@ if (CLARITY_ID) {(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||
 if (GA4_ID) {var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id="+GA4_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",GA4_ID);}
 /* menu */
 (function(){var d=document.getElementById("drawer"),b=document.querySelector(".menu-btn");if(!d||!b)return;
-function o(){d.classList.add("open");d.setAttribute("aria-hidden","false");b.setAttribute("aria-expanded","true");document.body.classList.add("lock")}
-function c(){d.classList.remove("open");d.setAttribute("aria-hidden","true");b.setAttribute("aria-expanded","false");document.body.classList.remove("lock")}
+function o(){d.removeAttribute("inert");d.classList.add("open");d.setAttribute("aria-hidden","false");b.setAttribute("aria-expanded","true");document.body.classList.add("lock")}
+function c(){d.setAttribute("inert","");d.classList.remove("open");d.setAttribute("aria-hidden","true");b.setAttribute("aria-expanded","false");document.body.classList.remove("lock")}
 b.addEventListener("click",o);d.querySelectorAll("[data-close],nav a,.small a").forEach(function(x){x.addEventListener("click",c)});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")c()});})();
 document.addEventListener("click",function(e){var el=e.target.closest("[data-track]");if(!el)return;var n=el.getAttribute("data-track");try{if(window.clarity)clarity("event",n);if(window.gtag)gtag("event",n,{link_url:el.href||""});}catch(_){}});
