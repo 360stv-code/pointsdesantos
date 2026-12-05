@@ -390,6 +390,17 @@
     {
       "@type": "Hotel",
       "name": "Parque Balneário Hotel Santos",
+      "alternateName": "Parque Balneário Santos by Castelo Itaipava",
+      "url": "https://book.omnibees.com/chain/7641/hotel/8519?lang=pt-BR",
+      "telephone": "+55 800 799 9925",
+      "petsAllowed": true,
+      "image": [
+        "https://pointsdesantos.com.br/assets/img/parque-balneario-fachada.webp",
+        "https://pointsdesantos.com.br/assets/img/parque-balneario-piscina-cobertura.webp",
+        "https://pointsdesantos.com.br/assets/img/parque-balneario-vista-praia-gonzaga.webp",
+        "https://pointsdesantos.com.br/assets/img/parque-balneario-espreguicadeiras-vista-mar.webp",
+        "https://pointsdesantos.com.br/assets/img/parque-balneario-ofuro-bar.webp"
+      ],
       "starRating": {
         "@type": "Rating",
         "ratingValue": "5"
@@ -409,6 +420,13 @@
     {
       "@type": "Hotel",
       "name": "Sheraton Santos Hotel",
+      "url": "https://www.marriott.com/pt-br/hotels/saoss-sheraton-santos-hotel/overview/",
+      "telephone": "+55 13 3278-1400",
+      "numberOfRooms": 212,
+      "image": [
+        "https://pointsdesantos.com.br/assets/img/sheraton-santos-quarto-king.webp",
+        "https://pointsdesantos.com.br/assets/img/sheraton-santos-suite-sala.webp"
+      ],
       "starRating": {
         "@type": "Rating",
         "ratingValue": "5"
@@ -569,6 +587,26 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255
 .spot h3{margin:0 0 4px}
 .spot p{margin:0;font-size:.93rem}
 .spot .tag{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.spot-hotel{grid-column:1/-1}
+.hotel-gal{display:grid;grid-template-columns:1.6fr 1fr;gap:8px;margin:-6px -8px 14px}
+.hotel-gal figure{margin:0;overflow:hidden;border-radius:12px;height:260px}
+@media(max-width:767px){.hotel-gal figure{height:auto;aspect-ratio:16/9}}
+.spots-1{grid-template-columns:1fr!important}
+.hotel-car{position:relative;margin:-6px -8px 14px}
+.car-track{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:12px;outline:none}
+.car-track::-webkit-scrollbar{display:none}
+.car-track figure{flex:0 0 58%;margin:0;scroll-snap-align:start;position:relative;border-radius:12px;overflow:hidden;aspect-ratio:3/2}
+.car-track picture{display:block;height:100%}
+.car-track img{width:100%;height:100%;object-fit:cover;display:block}
+.car-track figcaption{position:absolute;left:8px;bottom:8px;background:rgba(11,31,51,.78);color:#F7F3EC;font-size:.72rem;padding:3px 9px;border-radius:99px}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:0;background:rgba(247,243,236,.92);color:#0B1F33;font-size:1.5rem;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.car-btn.prev{left:10px}.car-btn.next{right:10px}
+.hotel-facts{margin:10px 0 0;padding-left:18px;font-size:.93rem}
+.hotel-facts li{margin:4px 0}
+@media(max-width:767px){.car-track figure{flex-basis:86%}.car-btn{display:none}}
+.hotel-gal picture{display:block;height:100%}
+.hotel-gal img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:767px){.hotel-gal{grid-template-columns:1fr}}
 .cta-box{background:var(--navy);color:#e9e3d8;border-radius:18px;padding:30px 26px;margin:36px 0}
 .cta-box h3{color:#fff;margin-top:0}
 .cta-box p{color:#c9d1d9}
@@ -893,9 +931,45 @@ body.lock{overflow:hidden}
 
       <h2 id="hoteis">Onde se hospedar: hotéis 5 estrelas em Santos</h2>
       <p>Para quem vem de fora e quer conforto perto da orla, estes são os dois hotéis 5 estrelas mais bem avaliados da cidade. No Réveillon, as diárias costumam ter estadia mínima e pacotes especiais; reserve o quanto antes.</p>
-      <div class="spots">
-        <div class="spot"><span class="tag">Gonzaga · 30 m da praia</span><h3>Parque Balneário Hotel Santos</h3><p>Colado ao Shopping Parque Balneário e a poucos passos do palco da virada. Piscina na cobertura com vista para o mar. Há pacote de Réveillon 2027 anunciado, com jantar em 30/12 e ceia em 31/12; confira valores e regras no site do hotel.</p><p class="src" style="margin-top:8px">Av. Ana Costa, 555 · Gonzaga</p></div>
-        <div class="spot"><span class="tag">Aparecida · 2 quadras da praia</span><h3>Sheraton Santos Hotel</h3><p>O hotel mais bem avaliado da cidade pelos hóspedes, ao lado do Praiamar Shopping. Piscina coberta aquecida com vista panorâmica, academia e brinquedoteca. Fica perto da Ponta da Praia e do canal 5.</p><p class="src" style="margin-top:8px">R. Guaiaó, 70 · Aparecida · (13) 3278-1400</p></div>
+      <div class="spots spots-1">
+        <div class="spot spot-hotel">
+          <div class="hotel-car" aria-label="Galeria de fotos do Parque Balneário Hotel Santos">
+            <div class="car-track" tabindex="0">
+              <figure><picture><source media="(max-width: 767px)" srcset="/assets/img/parque-balneario-fachada-mobile.webp"><img src="/assets/img/parque-balneario-fachada.webp" alt="Fachada do Parque Balneário Hotel Santos, na Av. Ana Costa, com bandeiras na entrada" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Fachada</figcaption></figure>
+              <figure><picture><source media="(max-width: 767px)" srcset="/assets/img/parque-balneario-piscina-cobertura-mobile.webp"><img src="/assets/img/parque-balneario-piscina-cobertura.webp" alt="Piscina climatizada na cobertura do Parque Balneário Hotel, com espreguiçadeiras e guarda-sóis" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Piscina na cobertura</figcaption></figure>
+              <figure><picture><source media="(max-width: 767px)" srcset="/assets/img/parque-balneario-vista-praia-gonzaga-mobile.webp"><img src="/assets/img/parque-balneario-vista-praia-gonzaga.webp" alt="Vista da cobertura do hotel para a Praia do Gonzaga, a baía de Santos e a Ilha Porchat" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Vista para o Gonzaga</figcaption></figure>
+              <figure><picture><source media="(max-width: 767px)" srcset="/assets/img/parque-balneario-espreguicadeiras-vista-mar-mobile.webp"><img src="/assets/img/parque-balneario-espreguicadeiras-vista-mar.webp" alt="Espreguiçadeiras diante de janela de vidro com vista para o mar e a faixa de areia do Gonzaga" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Solário com vista</figcaption></figure>
+              <figure><picture><source media="(max-width: 767px)" srcset="/assets/img/parque-balneario-ofuro-bar-mobile.webp"><img src="/assets/img/parque-balneario-ofuro-bar.webp" alt="Ofurô com hidromassagem ao lado do bar da piscina, na área de lazer da cobertura" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Ofurô e bar</figcaption></figure>
+              <figure><picture><source media="(max-width: 767px)" srcset="/assets/img/parque-balneario-quarto-duas-camas-mobile.webp"><img src="/assets/img/parque-balneario-quarto-duas-camas.webp" alt="Quarto com duas camas de casal e enxoval branco com mantas azul-petróleo" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Quarto com 2 camas</figcaption></figure>
+              <figure><picture><source media="(max-width: 767px)" srcset="/assets/img/parque-balneario-quarto-casal-mobile.webp"><img src="/assets/img/parque-balneario-quarto-casal.webp" alt="Quarto com cama de casal, poltrona e mesa de trabalho" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Quarto casal</figcaption></figure>
+              <figure><picture><source media="(max-width: 767px)" srcset="/assets/img/parque-balneario-academia-mobile.webp"><img src="/assets/img/parque-balneario-academia.webp" alt="Academia com esteiras e estação de musculação diante de janelas com vista para o mar" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Academia</figcaption></figure>
+              <figure><picture><source media="(max-width: 767px)" srcset="/assets/img/parque-balneario-cafe-da-manha-mobile.webp"><img src="/assets/img/parque-balneario-cafe-da-manha.webp" alt="Buffet do café da manhã com croissants, pão de queijo e bolos caseiros" width="800" height="533" loading="lazy" decoding="async"></picture><figcaption>Café da manhã</figcaption></figure>
+              <figure><picture><source media="(max-width: 767px)" srcset="/assets/img/parque-balneario-espaco-kids-mobile.webp"><img src="/assets/img/parque-balneario-espaco-kids.webp" alt="Espaço kids colorido com casinhas, escorregador em tubo e piso de tatame" width="800" height="450" loading="lazy" decoding="async"></picture><figcaption>Espaço kids</figcaption></figure>
+            </div>
+            <button class="car-btn prev" type="button" aria-label="Foto anterior">‹</button>
+            <button class="car-btn next" type="button" aria-label="Próxima foto">›</button>
+          </div>
+          <span class="tag">Gonzaga · 30 m da praia</span><h3>Parque Balneário Hotel Santos</h3>
+          <p>Hotel da rede Castelo Itaipava no coração do Gonzaga, colado ao Shopping Parque Balneário e a poucos passos do palco da virada. Na cobertura ficam a piscina climatizada, o bar com petiscos e drinks e um ofurô com hidromassagem, tudo com vista para o mar. Há pacote de Réveillon 2027 anunciado, com jantar em 30/12 e ceia em 31/12; confira valores e regras no site do hotel.</p>
+          <ul class="hotel-facts">
+            <li><b>Quartos:</b> Quádruplo Standard (30 m², vista para a cidade), Quádruplo Deluxe (30 m², vista para o mar, com frigobar) e Suíte Deluxe (35 m², cama king e banheira).</li>
+            <li><b>Família:</b> espaço kids, Copinha do Bebê, sala de jogos e bilhar. Recreação para crianças e adultos aos fins de semana e feriados.</li>
+            <li><b>Comer:</b> restaurante com pescados frescos e cardápio variado. Aos sábados, Feijoada do Parque. Há tarifa com meia pensão: 1 refeição por diária (entrada, principal e sobremesa), das 12h às 22h, bebidas à parte.</li>
+            <li><b>Serviços:</b> Wi-Fi grátis, recepção e serviço de quarto 24 horas, academia. Aceita pets de pequeno porte, com taxa diária e carteira de vacinação em dia.</li>
+          </ul>
+          <p class="src" style="margin-top:8px">Av. Ana Costa, 555 · Gonzaga · Reservas 0800 799 9925 · <a href="https://book.omnibees.com/chain/7641/hotel/8519?lang=pt-BR" rel="noopener" target="_blank">Site oficial e reservas</a></p>
+          <p class="src">Fotos: divulgação Parque Balneário Hotel Santos / Hotéis by Castelo Itaipava.</p>
+        </div>
+        <div class="spot spot-hotel">
+          <div class="hotel-gal">
+            <figure><picture><source media="(max-width: 767px)" srcset="/assets/img/sheraton-santos-quarto-king-mobile.webp"><img src="/assets/img/sheraton-santos-quarto-king.webp" alt="Quarto King do Sheraton Santos Hotel com cama king-size de enxoval branco, cabeceira em couro caramelo e painel de vidro decorado" width="800" height="267" loading="lazy" decoding="async"></picture></figure>
+            <figure><picture><source media="(max-width: 767px)" srcset="/assets/img/sheraton-santos-suite-sala-mobile.webp"><img src="/assets/img/sheraton-santos-suite-sala.webp" alt="Sala de estar de suíte do Sheraton Santos Hotel com sofás, mesa de jantar e janelas do piso ao teto com vista noturna da cidade" width="800" height="449" loading="lazy" decoding="async"></picture></figure>
+          </div>
+          <span class="tag">Aparecida · 2 quadras da praia</span><h3>Sheraton Santos Hotel</h3>
+          <p>O hotel mais bem avaliado da cidade pelos hóspedes, ligado ao Praiamar Shopping. São 212 quartos e suítes, alguns conjugados. O quarto King tem cama king-size ou duas camas de casal Sheraton Signature Sleep e janelas do piso ao teto com vista de Santos. Piscina coberta aquecida com vista panorâmica, academia e brinquedoteca. Fica perto da Ponta da Praia e do canal 5.</p>
+          <p class="src" style="margin-top:8px">R. Guaiaó, 70 · Aparecida · (13) 3278-1400 · <a href="https://www.marriott.com/pt-br/hotels/saoss-sheraton-santos-hotel/overview/" rel="noopener" target="_blank">Site oficial</a> · <a href="https://www.marriott.com/en-us/hotels/saoss-sheraton-santos-hotel/rooms/" rel="noopener" target="_blank">Quartos</a></p>
+          <p class="src">Fotos: divulgação Sheraton Santos Hotel / Marriott International.</p>
+        </div>
       </div>
       <p class="note">Disponibilidade e preços mudam a cada dia; consulte diretamente o hotel. O Points de Santos não tem parceria com esses hotéis.</p>
 
@@ -993,5 +1067,6 @@ b.addEventListener("click",o);d.querySelectorAll("[data-close],nav a,.small a").
 document.addEventListener("keydown",function(e){if(e.key==="Escape")c()});})();
 document.addEventListener("click",function(e){var el=e.target.closest("[data-track]");if(!el)return;var n=el.getAttribute("data-track");try{if(window.clarity)clarity("event",n);if(window.gtag)gtag("event",n,{link_url:el.href||""});}catch(_){}});
 </script>
+<script>document.querySelectorAll('.hotel-car').forEach(function(c){var t=c.querySelector('.car-track');function go(d){t.scrollBy({left:d*t.querySelector('figure').offsetWidth+d*8,behavior:'smooth'})}c.querySelector('.prev').addEventListener('click',function(){go(-1)});c.querySelector('.next').addEventListener('click',function(){go(1)})});</script>
 </body>
 </html>
