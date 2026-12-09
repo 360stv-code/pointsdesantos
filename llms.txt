@@ -6,11 +6,18 @@ O Points de Santos é um guia local mantido pela Lisboa Solutions. Os conteúdos
 
 ## Páginas principais
 - [Página inicial](https://pointsdesantos.com.br/): visão geral dos points de Santos por categoria e bairro, temporada de verão e perguntas frequentes.
+- [Privacidade e cookies](https://pointsdesantos.com.br/privacidade/): uso de Microsoft Clarity e Google Analytics com consentimento (LGPD).
 - [Réveillon em Santos](https://pointsdesantos.com.br/reveillon-santos/): guia da virada 2026/2027 — onde ver a queima de fogos na orla, programação oficial, trânsito, como chegar e onde jantar.
-- [Hotéis em Santos](https://pointsdesantos.com.br/hoteis-em-santos/): hotéis recomendados pelo guia perto da praia — Parque Balneário Hotel Santos (Gonzaga, 30 m da praia, aceita pets de pequeno porte) e Sheraton Santos Hotel (Aparecida, 2 quadras da praia, ligado ao Praiamar Shopping), com fotos, quartos, lazer e link para os sites oficiais.
+
+## Parceiros fundadores
+- [Quiosque Burgman Canal 4](https://pointsdesantos.com.br/#burgman): quiosque pé na areia na orla de Santos (Canal 4), desde 2016, com chopp, caipirinhas, drinks, smash burgers e porções; pet friendly; promoção carro-chefe: caipirinha em dobro (duas caipirinhas de limão com vodka por R$ 29,99, cardápio oficial em 9/12/2026). A rede Burgman também tem quiosques nos canais 5 e 6. Cardápio: https://www.dguests.com.br/cardapio/quiosque4
+- [Tocaia Bar e Restaurante](https://pointsdesantos.com.br/#tocaia): cozinha ibérica contemporânea e alta coquetelaria, chef Vinicius Martins. Av. Rei Alberto I, 280, Ponta da Praia, Santos. Reservas: https://reservation.getin.app/M1myOM13
+- [Gratti Cucina Italiana](https://pointsdesantos.com.br/#gratti): cozinha italiana com massas artesanais próprias, chef Vinicius Martins. Av. Antônio Guenaga, 44, Canal 7, Santos. Ter a sex a partir das 18h; sáb e dom almoço e jantar; fecha às segundas. Reservas: https://r.odionisio.com/gratti
+
+## Saúde e bem-estar
+- [Bio Ritmo Santos – Praiamar Corporate](https://pointsdesantos.com.br/#bioritmo): academia premium na Rua Guaiaó, 66, Piso L4, Aparecida, Santos (ao lado do Praiamar Shopping). Musculação e studios de Torq, Race, Vidya e ginástica. Seg a sex 6h–22h; sáb e feriados 8h–14h; dom fechado. Tel. (13) 98815-3799. Alunos com plano Multi Club da rede Bio Ritmo podem treinar na unidade.
 
 ## Contexto
 - Alta temporada: de dezembro a março, com picos no Réveillon e no Carnaval.
 - Referência de localização usada pelos santistas: os canais numerados de 1 a 7 ao longo da orla.
-- Estabelecimentos marcados como "Parceiro" têm página própria com dados verificados (endereço, horário, contato).
-- Hotéis marcados como "Recomendação do guia" foram selecionados pela equipe editorial do Points de Santos.
+- Estabelecimentos marcados como "Parceiro fundador" têm dados verificados nos perfis oficiais (endereço, horário, reserva).

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacidade e cookies | Points de Santos</title>
+<meta name="description" content="Como o Points de Santos usa cookies de medição (Microsoft Clarity e Google Analytics), quais dados coleta e como recusar ou mudar sua escolha.">
+<link rel="canonical" href="https://pointsdesantos.com.br/privacidade/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0B1F33">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root{--navy:#0B1F33;--gold:#C9A96E;--gold-2:#e2c995;--cream:#F7F3EC;--ink:#1b2430;--muted:#5d6b7a}
+html,body{background:var(--navy)}body{margin:0;font:16px/1.65 Inter,system-ui,-apple-system,sans-serif;color:var(--ink)}
+header,footer{color:var(--cream);padding:18px 20px}header a{color:var(--cream);text-decoration:none;font-weight:600;letter-spacing:.04em}
+footer{font-size:.85rem}footer a{color:var(--gold-2)}
+main{background:var(--cream);padding:40px 20px 56px}
+.wrap{max-width:760px;margin:0 auto}
+h1{font-family:Georgia,"Cormorant Garamond",serif;font-size:2.1rem;line-height:1.15;color:var(--navy);margin:0 0 8px}
+h2{font-family:Georgia,"Cormorant Garamond",serif;color:var(--navy);font-size:1.35rem;margin:30px 0 8px}
+.upd{color:var(--muted);font-size:.88rem}
+button.re{font:600 15px Inter,system-ui,sans-serif;background:var(--navy);color:var(--cream);border:0;border-radius:999px;padding:11px 22px;cursor:pointer;margin-top:8px}
+a{color:var(--navy)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="/">← Points de Santos</a></div></header>
+<main><div class="wrap">
+<h1>Privacidade e cookies</h1>
+<p class="upd">Atualizado em 9 de dezembro de 2026</p>
+<p>O Points de Santos (pointsdesantos.com.br) é um guia de bares, restaurantes, quiosques e docerias de Santos, mantido pela Lisboa Solutions. Esta página explica quais dados o site coleta, para quê e como você controla isso, conforme a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).</p>
+
+<h2>O que coletamos</h2>
+<p>O site não tem cadastro, login nem formulário. Não pedimos nome, e-mail ou telefone. Se você aceitar os cookies de medição, coletamos dados de navegação, como páginas visitadas, cliques em botões (por exemplo, "Reservar mesa", "Como chegar" e WhatsApp), tempo na página, tipo de aparelho e cidade aproximada.</p>
+
+<h2>Ferramentas usadas</h2>
+<p><b>Microsoft Clarity:</b> mostra mapas de calor e gravações anônimas da navegação, para entendermos o que é útil no guia. Campos de texto são mascarados. <a href="https://privacy.microsoft.com/pt-br/privacystatement" rel="noopener" target="_blank">Política da Microsoft</a>.</p>
+<p><b>Google Analytics 4:</b> mede visitas e cliques de forma estatística. <a href="https://policies.google.com/privacy?hl=pt-BR" rel="noopener" target="_blank">Política do Google</a>.</p>
+<p>As duas ferramentas só são carregadas depois que você clica em <b>Aceitar</b> no aviso de cookies. Se você clicar em <b>Recusar</b>, nenhuma delas é carregada e nenhum cookie de medição é gravado.</p>
+
+<h2>Para que usamos</h2>
+<p>Para melhorar o conteúdo do guia e para mostrar aos estabelecimentos parceiros quantas pessoas clicaram para reservar, ligar ou ver a rota até eles, sempre em números agregados, sem identificar ninguém. Não vendemos dados e não usamos os dados para anúncios.</p>
+
+<h2>Sua escolha</h2>
+<p>Você pode mudar sua decisão a qualquer momento. A escolha fica salva apenas no seu navegador.</p>
+<button class="re" type="button" onclick="pdsReopen()">Rever minha escolha de cookies</button>
+
+<h2>Links externos</h2>
+<p>O guia tem links para sites de reserva, Instagram, WhatsApp e Google Maps. Ao abrir esses links, valem as regras de privacidade de cada serviço.</p>
+
+<h2>Contato</h2>
+<p>Dúvidas ou pedidos sobre seus dados: <a href="mailto:360stv@gmail.com">360stv@gmail.com</a>.</p>
+</div></main>
+<footer><div class="wrap">© 2026 Points de Santos · Um projeto Lisboa Solutions · <a href="/">Início</a> · <a href="/reveillon-santos/">Réveillon em Santos</a></div></footer>
+<style>
+/* consentimento */
+#ck{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;background:#0B1F33;color:#F7F3EC;border:1px solid rgba(201,169,110,.45);border-radius:14px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.35);font:14px/1.45 Inter,system-ui,sans-serif;max-width:560px;margin:0 auto}
+#ck p{margin:0 0 10px}#ck a{color:#e2c995;text-decoration:underline}
+#ck .b{display:flex;gap:8px;flex-wrap:wrap}
+#ck button{font:600 14px Inter,system-ui,sans-serif;border-radius:999px;padding:9px 18px;cursor:pointer;border:1px solid #C9A96E}
+#ck .ok{background:#C9A96E;color:#0B1F33}#ck .no{background:transparent;color:#F7F3EC}
+</style>
+<script>
+/* ===== Consentimento LGPD: Clarity e GA4 só carregam após "Aceitar" ===== */
+var CLARITY_ID = "zq7nw4x41i";
+var GA4_ID = "G-ZX3E4VN2BN";
+function pdsLoadTrackers(){
+  if (window.__pdsT) return; window.__pdsT = 1;
+  (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script",CLARITY_ID);
+  var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id="+GA4_ID;document.head.appendChild(s);
+  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",GA4_ID);
+}
+function pdsGet(){try{return localStorage.getItem("pds_consent")}catch(_){return null}}
+function pdsSet(v){try{localStorage.setItem("pds_consent",v)}catch(_){}}
+function pdsBanner(){
+  if (document.getElementById("ck")) return;
+  var d=document.createElement("div");d.id="ck";d.setAttribute("role","dialog");d.setAttribute("aria-label","Aviso de cookies");
+  d.innerHTML='<p>Usamos cookies de medição (Microsoft Clarity e Google Analytics) para entender o uso do site e melhorar o guia. Você escolhe. <a href="/privacidade/">Saiba mais</a>.</p><div class="b"><button type="button" class="ok">Aceitar</button><button type="button" class="no">Recusar</button></div>';
+  document.body.appendChild(d);
+  d.querySelector(".ok").onclick=function(){pdsSet("yes");d.remove();pdsLoadTrackers();};
+  d.querySelector(".no").onclick=function(){pdsSet("no");d.remove();};
+}
+window.pdsReopen=function(){try{localStorage.removeItem("pds_consent")}catch(_){}pdsBanner();};
+(function(){var c=pdsGet();if(c==="yes")pdsLoadTrackers();else if(c!=="no"){if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",pdsBanner);else pdsBanner();}})();
+</script>
+</body>
+</html>
