@@ -334,6 +334,9 @@ section{padding:88px 0}
 .cats{grid-template-columns:repeat(2,1fr)}
 .cat{background:#fff;border:1px solid #ece5d8;border-radius:var(--r);padding:22px 18px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}
 .cat:hover{border-color:var(--gold);transform:translateY(-2px)}
+
+.cat.link{text-decoration:none;color:inherit}
+.cat .go{display:block;margin-top:6px;font-style:normal;font-size:.78rem;font-weight:600;color:var(--gold);letter-spacing:.04em}
 .cat .ico{width:38px;height:38px;color:var(--gold)}
 .cat h3{font-size:1.4rem;color:var(--navy)}
 .cat span{font-size:.8rem;color:var(--muted)}
@@ -383,7 +386,7 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255
   body{padding-bottom:0}
   .bar{display:none}
   .nav{display:flex}
-  .cats{grid-template-columns:repeat(3,1fr)}
+  .cats{grid-template-columns:repeat(4,1fr)}
   .hoods{grid-template-columns:1fr 1fr;column-gap:56px}
   .season{grid-template-columns:1fr 1fr}
   .partner{grid-template-columns:1.2fr 1fr;padding:60px 56px;align-items:center}
@@ -499,12 +502,14 @@ body.lock{overflow:hidden}
       <h2>Escolha o seu clima</h2>
       <p class="lead">Do chopp gelado no fim de tarde ao jantar especial com vista para o mar.</p>
       <div class="grid cats">
-        <div class="cat"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 7h9v13H6zM15 10h2.5a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H15M6 7c0-2 1.5-3 3-3 1 0 1.5.5 2 .5s1-.5 2-.5c1.5 0 2 1.2 2 3"/></svg><div><h3>Chopp e cervejarias</h3><span>Choperias e artesanais</span></div></div>
-        <div class="cat"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11 12 5l9 6M5 10v9M19 10v9M3 19h18M2 22c2-1.3 4-1.3 6 0s4 1.3 6 0 4-1.3 6 0"/></svg><div><h3>Quiosques da orla</h3><span>Pé na areia, canal a canal</span></div></div>
-        <div class="cat"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M7 3v8a2 2 0 0 1-4 0V3M5 11v10M17 3c-2 0-3 2.5-3 6s1 4 3 4v8"/></svg><div><h3>Restaurantes</h3><span>Do frutos do mar ao italiano</span></div></div>
+        <a class="cat link" href="#burgman" data-track="categoria_chopp"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 7h9v13H6zM15 10h2.5a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H15M6 7c0-2 1.5-3 3-3 1 0 1.5.5 2 .5s1-.5 2-.5c1.5 0 2 1.2 2 3"/></svg><div><h3>Chopp e cervejarias</h3><span>Choperias e artesanais</span><em class="go">Ver →</em></div></a>
+        <a class="cat link" href="#burgman" data-track="categoria_quiosques"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11 12 5l9 6M5 10v9M19 10v9M3 19h18M2 22c2-1.3 4-1.3 6 0s4 1.3 6 0 4-1.3 6 0"/></svg><div><h3>Quiosques da orla</h3><span>Pé na areia, canal a canal</span><em class="go">Ver →</em></div></a>
+        <a class="cat link" href="#parceiros-fundadores" data-track="categoria_restaurantes"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M7 3v8a2 2 0 0 1-4 0V3M5 11v10M17 3c-2 0-3 2.5-3 6s1 4 3 4v8"/></svg><div><h3>Restaurantes</h3><span>Do frutos do mar ao italiano</span><em class="go">Ver →</em></div></a>
+        <a class="cat link" href="#burgman" data-track="categoria_hamburguer"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10c0-3.5 3.6-6 8-6s8 2.5 8 6zM3 14h18M4 17h16a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3"/></svg><div><h3>Hambúrguer e lanches</h3><span>Smash, artesanal e shakes</span><em class="go">Ver →</em></div></a>
+        <a class="cat link" href="/reveillon-santos/#hoteis" data-track="categoria_hoteis"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 19V6M3 14h18v5M21 14v-2a3 3 0 0 0-3-3h-7v5M7 11.5a1.5 1.5 0 1 0 0-.01"/></svg><div><h3>Hotéis e hospedagem</h3><span>Perto da praia e do Réveillon</span><em class="go">Ver →</em></div></a>
+        <a class="cat link" href="#bem-estar" data-track="categoria_bem_estar"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 12h2M20 12h2M5 8v8M19 8v8M8 6v12M16 6v12M8 12h8"/></svg><div><h3>Saúde e bem-estar</h3><span>Academia e treino nas férias</span><em class="go">Ver →</em></div></a>
         <div class="cat"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8"/><path d="M8 12h8M12 8v8"/></svg><div><h3>Botecos</h3><span>Petisco, samba e tradição</span></div></div>
         <div class="cat"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 13h16l-1.5 7h-13zM7 13c0-3 2-6 5-6s5 3 5 6M12 7V4"/></svg><div><h3>Doces e cafés</h3><span>Confeitarias e boulangeries</span></div></div>
-        <div class="cat"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10c0-3.5 3.6-6 8-6s8 2.5 8 6zM3 14h18M4 17h16a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3"/></svg><div><h3>Hambúrguer e lanches</h3><span>Smash, artesanal e shakes</span></div></div>
       </div>
     </div>
   </section>
