@@ -531,6 +531,13 @@ body.lock{overflow:hidden}
 @media(max-width:600px){.cmp th:nth-child(4),.cmp td:nth-child(4){display:none}.cmp th,.cmp td{padding:9px 8px}}
 footer .cols a{display:inline-block;padding:5px 0}
 .faq .eyebrow{color:#7d5f27}
+#ck{position:fixed;left:10px;right:10px;bottom:10px;z-index:9999;background:#0B1F33;color:#F7F3EC;border:1px solid rgba(201,169,110,.45);border-radius:12px;padding:8px 10px 8px 14px;box-shadow:0 8px 24px rgba(0,0,0,.35);font:12.5px/1.35 Inter,system-ui,sans-serif;max-width:520px;margin:0 auto;display:flex;align-items:center;gap:8px}
+#ck p{margin:0;flex:1}
+#ck a{color:#e2c995;text-decoration:underline}
+#ck .b{display:flex;gap:6px;flex-shrink:0}
+#ck button{font:600 12.5px Inter,system-ui,sans-serif;border-radius:999px;padding:6px 12px;cursor:pointer;border:1px solid #C9A96E}
+#ck .ok{background:#C9A96E;color:#0B1F33}
+#ck .no{background:transparent;color:#F7F3EC}
 </style>
 </head>
 <body>
@@ -674,14 +681,31 @@ footer .cols a{display:inline-block;padding:5px 0}
 </footer>
 
 <script>
-var CLARITY_ID = "";
-var GA4_ID = "";
-if (CLARITY_ID) {(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script",CLARITY_ID);}
-if (GA4_ID) {var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id="+GA4_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",GA4_ID);}
+/* ===== Consentimento LGPD: Clarity e GA4 só carregam após "Aceitar" ===== */
+var CLARITY_ID = "zq7nw4x41i";
+var GA4_ID = "G-ZX3E4VN2BN";
+function pdsLoadTrackers(){
+  if (window.__pdsT) return; window.__pdsT = 1;
+  (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script",CLARITY_ID);
+  var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id="+GA4_ID;document.head.appendChild(s);
+  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",GA4_ID);
+}
+function pdsGet(){try{return localStorage.getItem("pds_consent")}catch(_){return null}}
+function pdsSet(v){try{localStorage.setItem("pds_consent",v)}catch(_){}}
+function pdsBanner(){
+  if (document.getElementById("ck")) return;
+  var d=document.createElement("div");d.id="ck";d.setAttribute("role","dialog");d.setAttribute("aria-label","Aviso de cookies");
+  d.innerHTML='<p>Usamos cookies de medição. <a href="/privacidade/">Saiba mais</a></p><div class="b"><button type="button" class="ok">Aceitar</button><button type="button" class="no">Recusar</button></div>';
+  document.body.appendChild(d);
+  d.querySelector(".ok").onclick=function(){pdsSet("yes");d.remove();pdsLoadTrackers();};
+  d.querySelector(".no").onclick=function(){pdsSet("no");d.remove();};
+}
+window.pdsReopen=function(){try{localStorage.removeItem("pds_consent")}catch(_){}pdsBanner();};
+(function(){var c=pdsGet();if(c==="yes")pdsLoadTrackers();else if(c!=="no"){if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",pdsBanner);else pdsBanner();}})();
 /* menu */
 (function(){var d=document.getElementById("drawer"),b=document.querySelector(".menu-btn");if(!d||!b)return;
-function o(){d.removeAttribute("inert");d.classList.add("open");d.setAttribute("aria-hidden","false");b.setAttribute("aria-expanded","true");document.body.classList.add("lock")}
-function c(){d.setAttribute("inert","");d.classList.remove("open");d.setAttribute("aria-hidden","true");b.setAttribute("aria-expanded","false");document.body.classList.remove("lock")}
+function o(){d.classList.add("open");d.setAttribute("aria-hidden","false");b.setAttribute("aria-expanded","true");document.body.classList.add("lock")}
+function c(){d.classList.remove("open");d.setAttribute("aria-hidden","true");b.setAttribute("aria-expanded","false");document.body.classList.remove("lock")}
 b.addEventListener("click",o);d.querySelectorAll("[data-close],nav a,.small a").forEach(function(x){x.addEventListener("click",c)});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")c()});})();
 document.addEventListener("click",function(e){var el=e.target.closest("[data-track]");if(!el)return;var n=el.getAttribute("data-track");try{if(window.clarity)clarity("event",n);if(window.gtag)gtag("event",n,{link_url:el.href||""});}catch(_){}});
