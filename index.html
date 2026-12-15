@@ -194,7 +194,7 @@
 
 
 <script>
-/* ===== Medição (Clarity + GA4): sem aviso de cookies. Só carrega no navegador de quem já tinha aceitado antes ===== */
+/* ===== Medição (Clarity + GA4): carrega para todos; só não carrega em quem desativou na página de Privacidade ===== */
 var CLARITY_ID = "zq7nw4x41i";
 var GA4_ID = "G-ZX3E4VN2BN";
 function pdsLoadTrackers(){
@@ -203,7 +203,7 @@ function pdsLoadTrackers(){
   var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id="+GA4_ID;document.head.appendChild(s);
   window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",GA4_ID);
 }
-(function(){try{if(localStorage.getItem("pds_consent")==="yes")pdsLoadTrackers()}catch(_){}})();
+(function(){var c=null;try{c=localStorage.getItem("pds_consent")}catch(_){}if(c!=="no")pdsLoadTrackers();})();
 window.pdsOptOut=function(){try{localStorage.setItem("pds_consent","no")}catch(_){}location.reload();};
 /* menu */
 (function(){var d=document.getElementById("drawer"),b=document.querySelector(".menu-btn");if(!d||!b)return;
